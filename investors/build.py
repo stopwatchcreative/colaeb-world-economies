@@ -175,8 +175,12 @@ for x in csv.DictReader(open(P("loc_overrides.tsv")), delimiter="\t"):
     if r: r["city"], r["state"], r["cc"] = x["city"], x["state"], x["cc"]
 
 # Display-name fixes by domain (first source listed a regional office)
-for d, nm in {"antler.co": "Antler", "valleycapital.vc": "Valley Capital Partners"}.items():
+for d, nm in {"antler.co": "Antler", "valleycapital.vc": "Valley Capital Partners", "qca.com": "QCA Ventures"}.items():
     if "h:" + d in recs: recs["h:" + d]["name"] = nm
+
+# Type fixes by domain (groups Manny lists as angel networks)
+for d in ("gaingels.com", "launchpadventuregroup.com", "e8angels.com", "qca.com", "hydeparkangels.com"):
+    if "h:" + d in recs: recs["h:" + d]["type"] = "Angel network"
 
 # Shai Goldman fund list: no contacts, used only to add "latest fund" to firms already present
 shai = list(csv.reader(open(P("shai.csv"))))
