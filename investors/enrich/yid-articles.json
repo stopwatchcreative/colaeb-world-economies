@@ -148,6 +148,14 @@
 "t": "Is Battery Smart Going Public? Inside Its $19.5M Pre-IPO Round",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/belgiums-ark-raises-about-6m-eur54m-seed-led-by-aperam-ventures-for-solvent-free-carbon-capture": {
+"d": "2026-12-01",
+"m": {
+"h:seederfund.be": "in"
+},
+"t": "Belgium's ARK Raises $6M Seed Led by Aperam Ventures for Solvent-Free Carbon Capture",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/biggest-vc-funding-rounds-this-week-november-6-2026": {
 "d": "2026-11-06",
 "m": {
@@ -500,6 +508,15 @@
 "t": "Even Healthcare Raises $50M Series B to Build Outcome-Driven Hospitals in India",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/everful-48-5m-series-a-vertex-january-capital-ai-sourcing": {
+"d": "2026-12-02",
+"m": {
+"h:squarepegcap.com": "in",
+"h:vertexventures.com": "in"
+},
+"t": "Everful Raises $48.5M Series A to Connect Small Retailers With Chinese Factories Using AI",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/ex-isro-engineers-raise-2-million-to-build-a-data-superhighway-in-space": {
 "d": "2026-10-14",
 "m": {},
@@ -705,6 +722,12 @@
 "h:generalcatalyst.com": "led"
 },
 "t": "Hypersonica Raises ~$112M Series B for European Hypersonic Missiles",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/imagen-100m-growth-capital-ai-radiology": {
+"d": "2026-11-30",
+"m": {},
+"t": "Imagen Raises $100M+ in Growth Capital to Hire Radiologists and Train Medical Imaging AI",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/intergrid-23-5m-kvanted-tesi-industrial-energy-autopilot": {
@@ -929,6 +952,15 @@
 "h:ycombinator.com": "in"
 },
 "t": "London's Model ML Raises $250M at a $1.5B Valuation, 18 Months After Exiting Stealth",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/modern-industrials-6m-seed-glasswing-ai-agents-manufacturers": {
+"d": "2026-11-30",
+"m": {
+"h:glasswing.vc": "led",
+"h:speedrun.a16z.com": "in"
+},
+"t": "Modern Industrials Raises $6M Seed Led by Glasswing Ventures to Bring Custom AI Agents to Manufacturers",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/modulate-raises-25m-for-audio-native-ai-that-hears-more-than-words": {
@@ -1196,6 +1228,12 @@
 "h:chiratae.com": "led"
 },
 "t": "Quanfluence Raises $10M to Build India's Photonic Quantum Computer",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/rbc-signals-10m-washington-harbour-satellite-ground-stations": {
+"d": "2026-12-01",
+"m": {},
+"t": "RBC Signals Secures $10M Growth Investment From Washington Harbour Partners to Expand Satellite Ground Network",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/reduck-raises-3m-pre-seed-to-make-ai-agents-faster-at-web-automation": {
