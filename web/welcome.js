@@ -68,7 +68,7 @@
 
   /* ---------- guide character ---------- */
   var LINES = [
-    "Hi! Want more customers? Join a vetted network of 700+ businesses.",
+    "Hi! Want more customers? Join a vetted network of over 30,000 professionals.",
     "Collaborate and Elevate. Let us introduce you to your next customer.",
     "Looking to grow? Colaeb makes warm, human-vetted introductions.",
     "Join the network and put your business on the map."
