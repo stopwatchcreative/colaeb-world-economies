@@ -134,6 +134,15 @@
 "stage": "Pre-seed, Seed",
 "status": "ok"
 },
+"1752.vc": {
+"check": "$1.5M\u2013$3M",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Consumer, Education, Fintech, Gaming and sports, Climate and energy",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A",
+"status": "ok"
+},
 "1776.vc": {
 "checked": "2026-11-13",
 "dead_runs": 3,
@@ -263,6 +272,15 @@
 "checked": "2026-11-13",
 "dead_runs": 0,
 "focus": "Climate and energy, AI, Mobility and logistics, Deep tech and hardware, SaaS and enterprise software, E-commerce and marketplaces",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
+"2468ventures.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Deep tech and hardware, Health",
 "latest_year": 2026,
 "stage": "",
 "status": "ok"
@@ -735,6 +753,16 @@
 "stage": "Pre-seed, Seed",
 "status": "ok"
 },
+"abacnest.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "SaaS and enterprise software, Climate and energy, AI, Health, Education, E-commerce and marketplaces",
+"latest_year": 2025,
+"moved_to": "abacnest.abaccapital.com",
+"stage": "Pre-seed, Seed",
+"status": "ok"
+},
 "abhealthventures.amerisourcebergen.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -786,6 +814,16 @@
 "stage": "",
 "status": "ok"
 },
+"abstractvc.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"moved_to": "abstract.com",
+"stage": "Seed",
+"status": "ok"
+},
 "abven.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -802,6 +840,15 @@
 "focus": "Deep tech and hardware, Health",
 "latest_year": 2023,
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"acadianventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "SaaS and enterprise software",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "accel.com": {
@@ -991,6 +1038,15 @@
 "stage": "",
 "status": "ok"
 },
+"activate.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware, AI, Education, Health, Biotech and life sciences",
+"latest_year": 2028,
+"stage": "",
+"status": "ok"
+},
 "activatecapital.com.au": {
 "check": "",
 "checked": "2026-11-13",
@@ -998,6 +1054,15 @@
 "focus": "Climate and energy, Deep tech and hardware, Biotech and life sciences",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"activatevp.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, Fintech",
+"latest_year": 2026,
+"stage": "Seed",
 "status": "ok"
 },
 "activecapital.com": {
@@ -1083,6 +1148,15 @@
 "stage": "Seed",
 "status": "ok"
 },
+"addition.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "Growth",
+"status": "ok"
+},
 "adm.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -1136,6 +1210,11 @@
 "latest_year": 2026,
 "stage": "",
 "status": "ok"
+},
+"aeroxventures.com": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
 },
 "aescuvest.eu": {
 "check": "",
@@ -1320,6 +1399,24 @@
 "stage": "Seed, Series B",
 "status": "ok"
 },
+"aifund.ai": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
+"aigrant.com": {
+"check": "$1M\u2013$100M",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Consumer",
+"latest_year": null,
+"stage": "Pre-seed, Seed",
+"status": "ok"
+},
 "aihuiong.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -1432,6 +1529,16 @@
 "focus": "Health, Deep tech and hardware, Data and analytics, Crypto and web3, Fintech, AI",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed, Series A, Series B, Growth",
+"status": "ok"
+},
+"alchemistaccelerator.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware, AI, Fintech, Health, SaaS and enterprise software, Mobility and logistics",
+"latest_year": 2026,
+"moved_to": "alchemist.vc",
+"stage": "Pre-seed, Seed, Series B",
 "status": "ok"
 },
 "alchemy-fund.com": {
@@ -1847,6 +1954,15 @@
 "stage": "",
 "status": "ok"
 },
+"altimeter.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "altvc.com": {
 "check": "$1M\u2013$10M",
 "checked": "2026-11-13",
@@ -1908,6 +2024,15 @@
 "focus": "Real estate and proptech, Education, Deep tech and hardware, Climate and energy, AI, Consumer",
 "latest_year": 2026,
 "stage": "Growth",
+"status": "ok"
+},
+"ambassadorsimpact.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Fintech, Health, Real estate and proptech, Climate and energy, Mobility and logistics, E-commerce and marketplaces",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "amecloudventures.com": {
@@ -1989,6 +2114,15 @@
 "stage": "",
 "status": "ok"
 },
+"amplifypartners.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Fintech, Crypto and web3, Education, SaaS and enterprise software, Data and analytics",
+"latest_year": 2025,
+"stage": "Seed, Series A, Series B",
+"status": "ok"
+},
 "amplitudevc.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -2019,6 +2153,15 @@
 "focus": "Fintech",
 "latest_year": 2018,
 "stage": "Seed, Growth",
+"status": "ok"
+},
+"analog.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, Fintech",
+"latest_year": null,
+"stage": "",
 "status": "ok"
 },
 "anamcaracapital.com": {
@@ -2116,6 +2259,15 @@
 "latest_year": 2021,
 "moved_to": "angelpad.com",
 "stage": "Seed",
+"status": "ok"
+},
+"angelscapital.es": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "SaaS and enterprise software",
+"latest_year": 2020,
+"stage": "",
 "status": "ok"
 },
 "angelssante.fr": {
@@ -2981,6 +3133,15 @@
 "stage": "Seed, Series A, Series B, Growth",
 "status": "ok"
 },
+"athletic.vc": {
+"check": "$50K\u2013$250K",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, AI",
+"latest_year": null,
+"stage": "Pre-seed, Seed, Series A",
+"status": "ok"
+},
 "athos-cap.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -3058,6 +3219,15 @@
 "checked": "2026-11-13",
 "dead_runs": 0,
 "status": "blocked"
+},
+"atoms.accel.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": 2026,
+"stage": "Pre-seed",
+"status": "ok"
 },
 "atoms.vc": {
 "check": "",
@@ -3736,6 +3906,11 @@
 "stage": "Growth",
 "status": "ok"
 },
+"baukunst.co": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
+},
 "baybg.de": {
 "check": "",
 "checked": "2026-11-13",
@@ -3822,6 +3997,15 @@
 "focus": "",
 "latest_year": null,
 "stage": "",
+"status": "ok"
+},
+"bcombinator.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Fintech",
+"latest_year": 2026,
+"stage": "Seed, Series A",
 "status": "ok"
 },
 "bcvp.com": {
@@ -4147,6 +4331,15 @@
 "stage": "Seed",
 "status": "ok"
 },
+"bezosexpeditions.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "bfc.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -4313,6 +4506,15 @@
 "checked": "2026-11-13",
 "dead_runs": 3,
 "status": "dead"
+},
+"bipventures.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, Health, AI",
+"latest_year": 2026,
+"stage": "Seed, Series A, Series B",
+"status": "ok"
 },
 "birchmerevc.com": {
 "check": "",
@@ -4858,6 +5060,15 @@
 "stage": "Pre-seed, Seed, Series A, Series B",
 "status": "ok"
 },
+"boost.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware",
+"latest_year": 2026,
+"stage": "Pre-seed",
+"status": "ok"
+},
 "boostcp.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -5379,6 +5590,15 @@
 "stage": "",
 "status": "ok"
 },
+"buildersvision.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Climate and energy, Food and agriculture, Education",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "buildingventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -5395,6 +5615,15 @@
 "focus": "",
 "latest_year": null,
 "stage": "",
+"status": "ok"
+},
+"bulletpitchplus.com": {
+"check": "$250K\u2013$500K",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, Media and creator economy, Real estate and proptech, SaaS and enterprise software, Gaming and sports, Fintech",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed",
 "status": "ok"
 },
 "bullish.co": {
@@ -5613,6 +5842,15 @@
 "focus": "Real estate and proptech, Fintech",
 "latest_year": 2026,
 "stage": "Series B",
+"status": "ok"
+},
+"cambrian.vc": {
+"check": "$300K\u2013$1M",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Fintech, Real estate and proptech, Health",
+"latest_year": null,
+"stage": "Pre-seed, Seed",
 "status": "ok"
 },
 "cambridgeangels.com": {
@@ -6108,6 +6346,11 @@
 "stage": "",
 "status": "ok"
 },
+"centraltexasangelnetwork.com": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
+},
 "centrica.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -6218,6 +6461,15 @@
 "checked": "2026-11-13",
 "dead_runs": 0,
 "status": "blocked"
+},
+"chemicalangels.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, Biotech and life sciences, Climate and energy, Food and agriculture, Mobility and logistics, Deep tech and hardware",
+"latest_year": 2026,
+"stage": "Seed",
+"status": "ok"
 },
 "cherry.vc": {
 "check": "",
@@ -7089,6 +7341,15 @@
 "dead_runs": 3,
 "status": "dead"
 },
+"consilienceventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware, AI",
+"latest_year": 2025,
+"stage": "Growth",
+"status": "ok"
+},
 "constellar.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -7400,6 +7661,16 @@
 "dead_runs": 3,
 "status": "dead"
 },
+"cowtownangels.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"moved_to": "cowtownangels.org",
+"stage": "",
+"status": "ok"
+},
 "cp.ventures": {
 "check": "",
 "checked": "2026-11-13",
@@ -7706,6 +7977,15 @@
 "stage": "Seed, Series B",
 "status": "ok"
 },
+"curativeventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Biotech and life sciences",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "curekidsventures.co.nz": {
 "check": "",
 "checked": "2026-11-13",
@@ -7893,6 +8173,15 @@
 "stage": "",
 "status": "ok"
 },
+"datatribe.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Cybersecurity, SaaS and enterprise software",
+"latest_year": 2026,
+"stage": "Seed, Growth",
+"status": "ok"
+},
 "davincicap.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -7927,6 +8216,15 @@
 "focus": "AI, Cybersecurity, SaaS and enterprise software, Deep tech and hardware, Data and analytics",
 "latest_year": 2025,
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"dayoneventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, SaaS and enterprise software, Consumer",
+"latest_year": 2026,
+"stage": "Seed, Series A",
 "status": "ok"
 },
 "dbicventures.ie": {
@@ -8149,6 +8447,15 @@
 "stage": "Seed, Series A",
 "status": "ok"
 },
+"definitioncap.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "defy.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -8165,6 +8472,15 @@
 "focus": "Biotech and life sciences",
 "latest_year": 2026,
 "stage": "",
+"status": "ok"
+},
+"delltechnologiescapital.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Consumer, AI",
+"latest_year": 2024,
+"stage": "Seed, Series A",
 "status": "ok"
 },
 "delphinus.vc": {
@@ -8402,6 +8718,15 @@
 "stage": "Pre-seed, Seed",
 "status": "ok"
 },
+"disruptive.tech": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "disruptivecapital.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -8538,6 +8863,11 @@
 "dead_runs": 3,
 "status": "dead"
 },
+"dqv.ventures": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
+},
 "dradscapital.com": {
 "checked": "2026-11-13",
 "dead_runs": 0,
@@ -8550,6 +8880,15 @@
 "focus": "Crypto and web3, E-commerce and marketplaces, AI, Fintech, Climate and energy, Health",
 "latest_year": null,
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"dragoneer.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "dragonflyenvirocapital.com": {
@@ -8697,6 +9036,11 @@
 "latest_year": null,
 "stage": "",
 "status": "ok"
+},
+"dst.global": {
+"checked": "2026-12-04",
+"dead_runs": 0,
+"status": "blocked"
 },
 "dta.qa": {
 "check": "",
@@ -9335,6 +9679,15 @@
 "stage": "Pre-seed, Seed, Series A",
 "status": "ok"
 },
+"embed.conviction.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Education",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "embed.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -9351,6 +9704,15 @@
 "focus": "AI, SaaS and enterprise software, Fintech",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed, Series A",
+"status": "ok"
+},
+"emcap.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, SaaS and enterprise software",
+"latest_year": 2026,
+"stage": "Series A",
 "status": "ok"
 },
 "emerald.vc": {
@@ -9396,6 +9758,15 @@
 "focus": "Fintech, AI",
 "latest_year": 2026,
 "stage": "Seed",
+"status": "ok"
+},
+"emersoncollective.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, Real estate and proptech, Mobility and logistics, Health, Climate and energy",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "empiricalventures.vc": {
@@ -9488,6 +9859,15 @@
 "focus": "AI, Deep tech and hardware, Health, Mobility and logistics, Gaming and sports, Climate and energy",
 "latest_year": 2026,
 "stage": "Seed, Series A",
+"status": "ok"
+},
+"endlessfrontierlabs.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Biotech and life sciences, Deep tech and hardware, Health",
+"latest_year": 2026,
+"stage": "Series A, Series B",
 "status": "ok"
 },
 "endurecap.com": {
@@ -9772,12 +10152,30 @@
 "stage": "",
 "status": "ok"
 },
+"equinor.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Climate and energy, Fintech",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "equitypitcher.com": {
 "check": "",
 "checked": "2026-11-13",
 "dead_runs": 0,
 "focus": "",
 "latest_year": 2025,
+"stage": "",
+"status": "ok"
+},
+"eranyc.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": 2026,
 "stage": "",
 "status": "ok"
 },
@@ -9825,6 +10223,15 @@
 "focus": "Climate and energy, Mobility and logistics, Deep tech and hardware, Consumer",
 "latest_year": 2027,
 "stage": "",
+"status": "ok"
+},
+"ethosfund.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, Biotech and life sciences",
+"latest_year": null,
+"stage": "Pre-seed",
 "status": "ok"
 },
 "eudaimoniacapital.com": {
@@ -9921,6 +10328,15 @@
 "focus": "",
 "latest_year": 2026,
 "stage": "Pre-seed",
+"status": "ok"
+},
+"everywhere.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, AI, Fintech, SaaS and enterprise software, Mobility and logistics, Climate and energy",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A, Series B",
 "status": "ok"
 },
 "evigalfa.pl": {
@@ -10111,6 +10527,15 @@
 "stage": "",
 "status": "ok"
 },
+"f.inc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware, AI, Biotech and life sciences, SaaS and enterprise software, Gaming and sports, Crypto and web3",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "f2a.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -10154,6 +10579,15 @@
 "focus": "Climate and energy, Education, Food and agriculture, Mobility and logistics, Health, Fintech",
 "latest_year": 2025,
 "stage": "Pre-seed, Seed, Growth",
+"status": "ok"
+},
+"factorialfunds.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "failup.com": {
@@ -10335,6 +10769,15 @@
 "focus": "Health, Biotech and life sciences",
 "latest_year": 2025,
 "stage": "Seed",
+"status": "ok"
+},
+"fi.co": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Education, Deep tech and hardware, Climate and energy",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed",
 "status": "ok"
 },
 "fifthwall.com": {
@@ -10545,6 +10988,15 @@
 "checked": "2026-11-13",
 "dead_runs": 3,
 "status": "dead"
+},
+"firstlook.vc": {
+"check": "$400K\u2013$1M",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Consumer, Education",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A, Series B",
+"status": "ok"
 },
 "firstmarkcap.com": {
 "checked": "2026-11-13",
@@ -10768,6 +11220,15 @@
 "focus": "Climate and energy, Cybersecurity",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"fo.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "SaaS and enterprise software, AI",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A",
 "status": "ok"
 },
 "focal.vc": {
@@ -11455,6 +11916,11 @@
 "stage": "",
 "status": "ok"
 },
+"future-cap.com": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
+},
 "future.ventures": {
 "check": "",
 "checked": "2026-11-13",
@@ -11536,6 +12002,15 @@
 "stage": "",
 "status": "ok"
 },
+"futuristic.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "fyrfly.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -11563,6 +12038,15 @@
 "stage": "Series B",
 "status": "ok"
 },
+"gacsymventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Crypto and web3, AI, Health, Fintech, E-commerce and marketplaces, Media and creator economy",
+"latest_year": null,
+"stage": "Seed",
+"status": "ok"
+},
 "gaiavc.co": {
 "check": "",
 "checked": "2026-11-13",
@@ -11570,6 +12054,15 @@
 "focus": "AI, SaaS and enterprise software, Mobility and logistics",
 "latest_year": 2024,
 "stage": "Pre-seed, Seed, Series B",
+"status": "ok"
+},
+"gaingels.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware, Health, Fintech, Consumer, Education, Climate and energy",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A, Series B, Growth",
 "status": "ok"
 },
 "galileo.ventures": {
@@ -11622,6 +12115,15 @@
 "checked": "2026-11-13",
 "dead_runs": 3,
 "status": "dead"
+},
+"ganas.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2025,
+"stage": "Pre-seed, Seed",
+"status": "ok"
 },
 "gandyr.com": {
 "check": "",
@@ -11699,6 +12201,15 @@
 "focus": "Fintech, AI, E-commerce and marketplaces, SaaS and enterprise software, Cybersecurity, Health",
 "latest_year": 2026,
 "stage": "Seed, Series A",
+"status": "ok"
+},
+"geek.vc": {
+"check": "$200K\u2013$800K",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, SaaS and enterprise software, Deep tech and hardware",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed",
 "status": "ok"
 },
 "geekdomfund.com": {
@@ -12125,6 +12636,20 @@
 "stage": "",
 "status": "ok"
 },
+"goodwatercap.com": {
+"checked": "2026-12-04",
+"dead_runs": 0,
+"status": "blocked"
+},
+"goodyearventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Mobility and logistics",
+"latest_year": null,
+"stage": "Seed, Growth",
+"status": "ok"
+},
 "gorillacapital.fi": {
 "check": "",
 "checked": "2026-11-13",
@@ -12363,6 +12888,15 @@
 "dead_runs": 0,
 "status": "blocked"
 },
+"greenoaks.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "greensky.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -12370,6 +12904,24 @@
 "focus": "SaaS and enterprise software",
 "latest_year": null,
 "stage": "",
+"status": "ok"
+},
+"greentown.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Climate and energy, Mobility and logistics, Food and agriculture, Health, Deep tech and hardware, AI",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A, Series B",
+"status": "ok"
+},
+"greycroft.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Consumer, Biotech and life sciences, Climate and energy, Gaming and sports, E-commerce and marketplaces",
+"latest_year": 2026,
+"stage": "Seed, Series A, Series B",
 "status": "ok"
 },
 "greylock.com": {
@@ -12475,6 +13027,15 @@
 "focus": "",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"group11.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "Seed, Series A",
 "status": "ok"
 },
 "grover.nz": {
@@ -12600,6 +13161,15 @@
 "stage": "Seed",
 "status": "ok"
 },
+"gulfsouthangels.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, Real estate and proptech, Food and agriculture, Fintech",
+"latest_year": 2026,
+"stage": "Seed, Series A, Series B",
+"status": "ok"
+},
 "gumi-cryptos.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -12715,6 +13285,15 @@
 "stage": "",
 "status": "ok"
 },
+"hankamer.baylor.edu": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Education, Health, Data and analytics, Media and creator economy, Real estate and proptech",
+"latest_year": 2027,
+"stage": "",
+"status": "ok"
+},
 "happinessvc.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -12817,6 +13396,15 @@
 "stage": "",
 "status": "ok"
 },
+"haun.co": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Fintech, AI",
+"latest_year": 2026,
+"stage": "Seed",
+"status": "ok"
+},
 "hax.co": {
 "check": "",
 "checked": "2026-11-13",
@@ -12833,6 +13421,15 @@
 "focus": "AI, Deep tech and hardware, Data and analytics, Media and creator economy, Gaming and sports",
 "latest_year": 2026,
 "stage": "Seed, Series B",
+"status": "ok"
+},
+"hbsangelsny.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Health, Fintech, Consumer",
+"latest_year": 2025,
+"stage": "",
 "status": "ok"
 },
 "hc9.vc": {
@@ -13154,6 +13751,11 @@
 "stage": "",
 "status": "ok"
 },
+"hf0.com": {
+"checked": "2026-12-04",
+"dead_runs": 0,
+"status": "blocked"
+},
 "hi5.ventures": {
 "check": "",
 "checked": "2026-11-13",
@@ -13331,6 +13933,15 @@
 "stage": "Seed",
 "status": "ok"
 },
+"hofcapital.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "hofvc.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -13384,6 +13995,33 @@
 "stage": "Pre-seed, Series A",
 "status": "ok"
 },
+"houseof.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Fintech, Mobility and logistics",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
+"houstonangelnetwork.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
+"houstonventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "hoxtonventures.com": {
 "check": "$500K\u2013$5M",
 "checked": "2026-11-13",
@@ -13418,6 +14056,15 @@
 "focus": "Biotech and life sciences, Deep tech and hardware, Climate and energy, Health, Gaming and sports, Education",
 "latest_year": 2027,
 "stage": "Pre-seed, Seed, Series A",
+"status": "ok"
+},
+"hubangels.com": {
+"check": "$250K\u2013$750K",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, Biotech and life sciences, Mobility and logistics",
+"latest_year": 2026,
+"stage": "Seed",
 "status": "ok"
 },
 "hubraum.com": {
@@ -13511,6 +14158,16 @@
 "focus": "SaaS and enterprise software",
 "latest_year": null,
 "stage": "",
+"status": "ok"
+},
+"hydeparkangels.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Health",
+"latest_year": 2026,
+"moved_to": "hpa.vc",
+"stage": "Pre-seed, Seed, Series A, Series B",
 "status": "ok"
 },
 "hydeparkvp.com": {
@@ -14169,6 +14826,15 @@
 "stage": "",
 "status": "ok"
 },
+"indiebio.co": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Biotech and life sciences, Deep tech and hardware, Climate and energy, AI",
+"latest_year": 2026,
+"stage": "Pre-seed",
+"status": "ok"
+},
 "indusage.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -14215,6 +14881,11 @@
 "latest_year": 2025,
 "stage": "Growth",
 "status": "ok"
+},
+"inflectionvc.com": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
 },
 "ingressivecapital.com": {
 "check": "",
@@ -14962,6 +15633,15 @@
 "dead_runs": 3,
 "status": "dead"
 },
+"ivp.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "j12ventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -15265,6 +15945,15 @@
 "focus": "E-commerce and marketplaces, Gaming and sports, Consumer",
 "latest_year": 2021,
 "stage": "",
+"status": "ok"
+},
+"jumpstart.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, SaaS and enterprise software, Mobility and logistics, Climate and energy, AI",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A, Series B",
 "status": "ok"
 },
 "junctiongrowthinvestors.com": {
@@ -15573,6 +16262,15 @@
 "dead_runs": 3,
 "status": "dead"
 },
+"kernel-capital.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware",
+"latest_year": 2026,
+"stage": "Seed, Growth",
+"status": "ok"
+},
 "kernventuregroup.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -15600,6 +16298,15 @@
 "checked": "2026-11-13",
 "dead_runs": 3,
 "status": "dead"
+},
+"khoslaventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Climate and energy, Health, Deep tech and hardware, Fintech, Consumer",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A, Series B",
+"status": "ok"
 },
 "ki.uk": {
 "check": "",
@@ -15943,6 +16650,16 @@
 "stage": "",
 "status": "ok"
 },
+"labs.robinhood.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, Mobility and logistics, Health, Real estate and proptech, AI",
+"latest_year": 2026,
+"moved_to": "robinhood.org",
+"stage": "",
+"status": "ok"
+},
 "laconiacapitalgroup.com": {
 "check": "$250K\u2013$1M",
 "checked": "2026-11-13",
@@ -16050,6 +16767,15 @@
 "focus": "Gaming and sports, AI",
 "latest_year": null,
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"launchaccelerator.co": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
 "status": "ok"
 },
 "launchcapital.com": {
@@ -16448,6 +17174,15 @@
 "stage": "Pre-seed, Seed, Series A, Series B",
 "status": "ok"
 },
+"lifescienceangels.com": {
+"check": "$100K\u2013$1.1M",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, Biotech and life sciences, Fintech",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "lifeventures.tech": {
 "checked": "2026-11-13",
 "dead_runs": 3,
@@ -16623,6 +17358,34 @@
 "stage": "Pre-seed, Seed, Series A, Series B",
 "status": "ok"
 },
+"livetheresidency.com": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
+},
+"localhosthq.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Deep tech and hardware",
+"latest_year": 2026,
+"stage": "Pre-seed",
+"status": "ok"
+},
+"lockheedmartin.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Climate and energy, AI, Deep tech and hardware, Mobility and logistics, Health, Education",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
+"lockstepventures.com": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
+},
 "locus.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -16780,6 +17543,15 @@
 "focus": "",
 "latest_year": null,
 "stage": "",
+"status": "ok"
+},
+"loyal.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Health, Climate and energy, Fintech, Education, Data and analytics",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Growth",
 "status": "ok"
 },
 "lrnewenergy.com": {
@@ -17143,6 +17915,15 @@
 "dead_runs": 3,
 "status": "dead"
 },
+"maineangels.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, Mobility and logistics, Climate and energy",
+"latest_year": 2022,
+"stage": "",
+"status": "ok"
+},
 "mainlineco.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -17329,6 +18110,16 @@
 "stage": "Series A",
 "status": "ok"
 },
+"marketplace.capital": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "E-commerce and marketplaces",
+"latest_year": null,
+"moved_to": "obsessedwithmarketplaces.com",
+"stage": "",
+"status": "ok"
+},
 "marlaccelerator.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -17358,6 +18149,15 @@
 "stage": "",
 "status": "ok"
 },
+"marsshot.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Consumer",
+"latest_year": 2023,
+"stage": "",
+"status": "ok"
+},
 "martletcap.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -17383,6 +18183,15 @@
 "focus": "Health, Media and creator economy",
 "latest_year": null,
 "stage": "Seed",
+"status": "ok"
+},
+"mashupventures.co": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, SaaS and enterprise software",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed",
 "status": "ok"
 },
 "masia.vc": {
@@ -17560,6 +18369,15 @@
 "stage": "",
 "status": "ok"
 },
+"mba-ventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2023,
+"stage": "Pre-seed, Seed",
+"status": "ok"
+},
 "mbventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -17598,6 +18416,16 @@
 "dead_runs": 0,
 "focus": "Health",
 "latest_year": 2019,
+"stage": "",
+"status": "ok"
+},
+"medstartr.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Gaming and sports, Mobility and logistics, Health, Education, Climate and energy, AI",
+"latest_year": 2026,
+"moved_to": "ststamfordmedicalgroup.com",
 "stage": "",
 "status": "ok"
 },
@@ -17761,6 +18589,15 @@
 "stage": "",
 "status": "ok"
 },
+"meritechcapital.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "meron.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -17917,6 +18754,15 @@
 "dead_runs": 0,
 "focus": "Fintech",
 "latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
+"microsoft.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Gaming and sports, Education, E-commerce and marketplaces, Climate and energy, Health",
+"latest_year": 2027,
 "stage": "",
 "status": "ok"
 },
@@ -18403,6 +19249,15 @@
 "stage": "Seed, Series A",
 "status": "ok"
 },
+"mostfund.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "Seed, Series A",
+"status": "ok"
+},
 "mothership.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -18437,6 +19292,15 @@
 "focus": "Fintech, AI, Cybersecurity, Consumer",
 "latest_year": 2026,
 "stage": "Seed, Series A, Series B, Growth",
+"status": "ok"
+},
+"moussepartners.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "moveenergy.vc": {
@@ -18531,6 +19395,15 @@
 "stage": "Pre-seed, Seed, Series A",
 "status": "ok"
 },
+"multicoin.capital": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Crypto and web3, Fintech, AI, E-commerce and marketplaces, Media and creator economy, Consumer",
+"latest_year": 2026,
+"stage": "Seed",
+"status": "ok"
+},
 "mundiventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -18573,6 +19446,15 @@
 "stage": "Seed, Series A, Series B",
 "status": "ok"
 },
+"mvp-vc.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Deep tech and hardware, Cybersecurity, Climate and energy",
+"latest_year": 2026,
+"stage": "Series A, Series B",
+"status": "ok"
+},
 "myriadventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -18580,6 +19462,15 @@
 "focus": "AI, Climate and energy, SaaS and enterprise software",
 "latest_year": 2026,
 "stage": "",
+"status": "ok"
+},
+"n47.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": 2025,
+"stage": "Series A, Series B",
 "status": "ok"
 },
 "narrative.fund": {
@@ -18730,6 +19621,15 @@
 "stage": "",
 "status": "ok"
 },
+"neo.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "neoteq.de": {
 "check": "",
 "checked": "2026-11-13",
@@ -18801,6 +19701,15 @@
 "focus": "Climate and energy, Food and agriculture, Biotech and life sciences, Deep tech and hardware, AI, Cybersecurity",
 "latest_year": 2029,
 "stage": "Seed, Series A, Series B",
+"status": "ok"
+},
+"nevcaut.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Fintech, AI, Data and analytics, Consumer",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "newalpha.com": {
@@ -18920,6 +19829,11 @@
 "newstack.vc": {
 "checked": "2026-11-13",
 "dead_runs": 3,
+"status": "dead"
+},
+"newstarventures.com": {
+"checked": "2026-12-04",
+"dead_runs": 1,
 "status": "dead"
 },
 "newtopia.vc": {
@@ -19112,6 +20026,16 @@
 "stage": "",
 "status": "ok"
 },
+"nido.ventures": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"moved_to": "desdeelnido.com",
+"stage": "Pre-seed",
+"status": "ok"
+},
 "nightventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -19130,6 +20054,15 @@
 "stage": "Pre-seed, Seed, Series A",
 "status": "ok"
 },
+"nirman.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Deep tech and hardware, Mobility and logistics",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "nisaamoils.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -19146,6 +20079,15 @@
 "focus": "Health, Biotech and life sciences, AI, Education, Data and analytics",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"nmangels.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, Health, Deep tech and hardware, Climate and energy, Biotech and life sciences, SaaS and enterprise software",
+"latest_year": 2026,
+"stage": "Seed",
 "status": "ok"
 },
 "noctua.vc": {
@@ -19182,6 +20124,15 @@
 "focus": "Biotech and life sciences, Health, Data and analytics, AI, Real estate and proptech, Fintech",
 "latest_year": 2021,
 "stage": "Seed, Series A",
+"status": "ok"
+},
+"nolabel.ventures": {
+"check": "$150K\u2013$250K",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Mobility and logistics, Health",
+"latest_year": 2023,
+"stage": "Growth",
 "status": "ok"
 },
 "noosphereventures.com": {
@@ -19256,6 +20207,15 @@
 "stage": "Seed",
 "status": "ok"
 },
+"northcoast.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "northcoastangelfund.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -19317,6 +20277,15 @@
 "focus": "",
 "latest_year": 2026,
 "stage": "Seed",
+"status": "ok"
+},
+"notablecap.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Cybersecurity, SaaS and enterprise software, Crypto and web3, Education",
+"latest_year": 2026,
+"stage": "Seed, Series B",
 "status": "ok"
 },
 "notationcapital.com": {
@@ -19398,11 +20367,38 @@
 "stage": "",
 "status": "ok"
 },
+"nufund.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "Seed, Growth",
+"status": "ok"
+},
 "nunccapital.com": {
 "check": "",
 "checked": "2026-11-13",
 "dead_runs": 0,
 "focus": "Deep tech and hardware, Climate and energy, AI",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
+"nvfund.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Biotech and life sciences, Health",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
+"nvidia.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Gaming and sports, Deep tech and hardware, Media and creator economy, Health, Mobility and logistics",
 "latest_year": 2026,
 "stage": "",
 "status": "ok"
@@ -19420,6 +20416,15 @@
 "latest_year": 2026,
 "moved_to": "norwest.com",
 "stage": "Seed, Series A, Growth",
+"status": "ok"
+},
+"nvpcap.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Health, Mobility and logistics, Data and analytics, E-commerce and marketplaces, Cybersecurity",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A",
 "status": "ok"
 },
 "nyca.com": {
@@ -19447,6 +20452,15 @@
 "focus": "Education, Health, Food and agriculture, Fintech",
 "latest_year": 2020,
 "stage": "Pre-seed, Seed, Series A",
+"status": "ok"
+},
+"oakhcft.com": {
+"check": "$1M\u2013$100M",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Fintech, Health",
+"latest_year": 2026,
+"stage": "Seed, Series A, Growth",
 "status": "ok"
 },
 "oakhousepartners.com": {
@@ -19602,6 +20616,15 @@
 "stage": "Pre-seed, Seed",
 "status": "ok"
 },
+"okta.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, SaaS and enterprise software, Health, Fintech, Education, E-commerce and marketplaces",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "oktogon.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -19742,6 +20765,15 @@
 "stage": "Pre-seed, Seed, Series A, Series B",
 "status": "ok"
 },
+"optumventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health",
+"latest_year": 2026,
+"stage": "Seed, Growth",
+"status": "ok"
+},
 "orangecorp.co": {
 "check": "",
 "checked": "2026-11-13",
@@ -19749,6 +20781,15 @@
 "focus": "AI, Media and creator economy, Climate and energy",
 "latest_year": 2028,
 "stage": "",
+"status": "ok"
+},
+"orbimed.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Biotech and life sciences, Health, AI",
+"latest_year": 2026,
+"stage": "Seed, Growth",
 "status": "ok"
 },
 "orbital.vc": {
@@ -19873,6 +20914,15 @@
 "stage": "",
 "status": "ok"
 },
+"outlander.vc": {
+"check": "$500K\u2013$2M",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Gaming and sports, Health, AI, Deep tech and hardware, Crypto and web3",
+"latest_year": 2022,
+"stage": "Pre-seed, Seed",
+"status": "ok"
+},
 "outlastfund.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -19898,6 +20948,15 @@
 "focus": "Deep tech and hardware, Biotech and life sciences",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed, Series A, Series B",
+"status": "ok"
+},
+"outside-vc.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Fintech",
+"latest_year": null,
+"stage": "Seed",
 "status": "ok"
 },
 "outsized.vc": {
@@ -19953,6 +21012,15 @@
 "focus": "SaaS and enterprise software, Fintech",
 "latest_year": null,
 "stage": "Pre-seed, Series A",
+"status": "ok"
+},
+"owlvc.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Education, Health, SaaS and enterprise software",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A, Series B",
 "status": "ok"
 },
 "oxcp.com": {
@@ -20097,6 +21165,15 @@
 "stage": "Pre-seed, Seed, Series A",
 "status": "ok"
 },
+"panache.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed, Series A",
+"status": "ok"
+},
 "pangeafund.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -20131,6 +21208,15 @@
 "focus": "",
 "latest_year": null,
 "stage": "Seed",
+"status": "ok"
+},
+"paradigm.xyz": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Crypto and web3, Fintech, Consumer, AI, Deep tech and hardware, E-commerce and marketplaces",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "parafi.capital": {
@@ -20175,6 +21261,15 @@
 "stage": "Pre-seed, Seed, Series A",
 "status": "ok"
 },
+"parkway.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware, AI, Health, Real estate and proptech",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "partechpartners.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -20212,6 +21307,11 @@
 "stage": "Pre-seed, Seed",
 "status": "ok"
 },
+"pdvc.com": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
+},
 "peak.capital": {
 "check": "",
 "checked": "2026-11-13",
@@ -20237,6 +21337,15 @@
 "focus": "AI, SaaS and enterprise software, E-commerce and marketplaces, Mobility and logistics, Gaming and sports, Fintech",
 "latest_year": 2026,
 "stage": "Series A, Series B, Growth",
+"status": "ok"
+},
+"peakxv.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, AI",
+"latest_year": 2026,
+"stage": "Seed, Growth",
 "status": "ok"
 },
 "pear.vc": {
@@ -20545,6 +21654,15 @@
 "focus": "Climate and energy",
 "latest_year": null,
 "stage": "Growth",
+"status": "ok"
+},
+"platan.us": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Fintech, SaaS and enterprise software, AI, Real estate and proptech, Education, E-commerce and marketplaces",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "playfair.vc": {
@@ -20910,6 +22028,15 @@
 "stage": "",
 "status": "ok"
 },
+"pritzkergroup.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "privilege-ventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -20978,6 +22105,15 @@
 "latest_year": 2026,
 "moved_to": "sting.co",
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"propellant.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "SaaS and enterprise software, Mobility and logistics, Health, Education, Fintech, Gaming and sports",
+"latest_year": 2025,
+"stage": "Pre-seed, Seed, Series A",
 "status": "ok"
 },
 "propeller.vc": {
@@ -21210,6 +22346,15 @@
 "focus": "SaaS and enterprise software, Media and creator economy, Education, AI, Consumer, E-commerce and marketplaces",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed, Series A",
+"status": "ok"
+},
+"qualcommventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Deep tech and hardware, Mobility and logistics, Cybersecurity",
+"latest_year": 2026,
+"stage": "Series A, Growth",
 "status": "ok"
 },
 "qualgro.com": {
@@ -21765,6 +22910,15 @@
 "dead_runs": 3,
 "status": "dead"
 },
+"restive.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Fintech, AI, SaaS and enterprise software",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed",
+"status": "ok"
+},
 "ret.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -21792,6 +22946,15 @@
 "stage": "",
 "status": "ok"
 },
+"rev1ventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, Education, AI, Fintech, Data and analytics, Real estate and proptech",
+"latest_year": 2026,
+"stage": "Seed",
+"status": "ok"
+},
 "revelpartners.com": {
 "check": "$3M\u2013$5M",
 "checked": "2026-11-13",
@@ -21817,6 +22980,15 @@
 "focus": "AI, Fintech, SaaS and enterprise software, Data and analytics, Cybersecurity, Health",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed, Series A, Series B",
+"status": "ok"
+},
+"revolution.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Real estate and proptech, Gaming and sports",
+"latest_year": 2026,
+"stage": "Seed, Growth",
 "status": "ok"
 },
 "revtechaccelerator.com": {
@@ -21858,6 +23030,24 @@
 "focus": "",
 "latest_year": 2024,
 "stage": "",
+"status": "ok"
+},
+"ribbitcap.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
+"riceberg.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware, Climate and energy, Cybersecurity, AI, Health, Mobility and logistics",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed",
 "status": "ok"
 },
 "ridge.vc": {
@@ -22015,6 +23205,15 @@
 "stage": "Pre-seed, Seed, Series A, Growth",
 "status": "ok"
 },
+"rockiesventureclub.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, Data and analytics, Climate and energy, Biotech and life sciences",
+"latest_year": 2026,
+"stage": "Seed, Series A",
+"status": "ok"
+},
 "rockstart.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -22065,6 +23264,15 @@
 "stage": "Seed, Series A, Series B, Growth",
 "status": "ok"
 },
+"rosestreetcapital.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Consumer",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "rothenbergventures.com": {
 "check": "$250K\u2013$4M",
 "checked": "2026-11-13",
@@ -22092,6 +23300,15 @@
 "checked": "2026-11-13",
 "dead_runs": 3,
 "status": "dead"
+},
+"rre.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Mobility and logistics, Deep tech and hardware",
+"latest_year": null,
+"stage": "Seed, Series A",
+"status": "ok"
 },
 "rs.ventures": {
 "check": "",
@@ -22273,6 +23490,15 @@
 "stage": "",
 "status": "ok"
 },
+"salesforceventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "SaaS and enterprise software, AI, Education, Gaming and sports, Deep tech and hardware",
+"latest_year": 2024,
+"stage": "Seed, Growth",
+"status": "ok"
+},
 "sallinggroup.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -22321,6 +23547,15 @@
 "focus": "Biotech and life sciences",
 "latest_year": 2026,
 "stage": "",
+"status": "ok"
+},
+"sandhillangels.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "Seed, Series B",
 "status": "ok"
 },
 "sandhilleast.net": {
@@ -22376,6 +23611,15 @@
 "focus": "Gaming and sports, Fintech, Crypto and web3, AI",
 "latest_year": null,
 "stage": "",
+"status": "ok"
+},
+"sapphireventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Education, SaaS and enterprise software, Consumer",
+"latest_year": 2026,
+"stage": "Seed, Series A, Growth",
 "status": "ok"
 },
 "sarahadowney.com": {
@@ -22448,6 +23692,15 @@
 "focus": "Consumer, Education, Climate and energy, AI, Fintech, Health",
 "latest_year": 2028,
 "stage": "Pre-seed, Seed, Series A",
+"status": "ok"
+},
+"scalevp.com": {
+"check": "$1M\u2013$500M",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": 2026,
+"stage": "Series A",
 "status": "ok"
 },
 "scania.com": {
@@ -22741,6 +23994,15 @@
 "stage": "Growth",
 "status": "ok"
 },
+"sequoiacap.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "seraphgroup.net": {
 "check": "",
 "checked": "2026-11-13",
@@ -23003,6 +24265,15 @@
 "stage": "",
 "status": "ok"
 },
+"shv.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "shv.io": {
 "check": "",
 "checked": "2026-11-13",
@@ -23044,6 +24315,15 @@
 "stage": "Pre-seed, Seed",
 "status": "ok"
 },
+"sierraangels.com": {
+"check": "$20K\u2013$100K",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "Seed",
+"status": "ok"
+},
 "sierraventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -23080,6 +24360,15 @@
 "checked": "2026-11-13",
 "dead_runs": 3,
 "status": "dead"
+},
+"silascapital.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Consumer",
+"latest_year": 2026,
+"stage": "Growth",
+"status": "ok"
 },
 "silicomventures.com": {
 "check": "",
@@ -23453,6 +24742,15 @@
 "stage": "",
 "status": "ok"
 },
+"sofinnova.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Biotech and life sciences, Health",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "sofinnovapartners.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -23579,6 +24877,24 @@
 "stage": "",
 "status": "ok"
 },
+"southloop.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Fintech, Health, Crypto and web3, Climate and energy, Food and agriculture, Education",
+"latest_year": 2025,
+"stage": "Pre-seed, Seed, Growth",
+"status": "ok"
+},
+"southparkcommons.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Education, Fintech, Consumer",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "sovacapital.com": {
 "checked": "2026-11-13",
 "dead_runs": 0,
@@ -23609,6 +24925,15 @@
 "focus": "Deep tech and hardware",
 "latest_year": 2026,
 "stage": "Seed",
+"status": "ok"
+},
+"sparkcapital.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2024,
+"stage": "Series B",
 "status": "ok"
 },
 "sparkgv.com": {
@@ -23651,6 +24976,15 @@
 "focus": "Health, Fintech, E-commerce and marketplaces, Deep tech and hardware, Crypto and web3, Consumer",
 "latest_year": 2025,
 "stage": "Pre-seed, Seed, Series B",
+"status": "ok"
+},
+"speedrun.a16z.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "E-commerce and marketplaces, AI",
+"latest_year": 2026,
+"stage": "Seed, Series A, Growth",
 "status": "ok"
 },
 "speedupenergyinnovation.com": {
@@ -23929,6 +25263,15 @@
 "dead_runs": 3,
 "status": "dead"
 },
+"startup.google.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
 "startup.network": {
 "check": "",
 "checked": "2026-11-13",
@@ -23936,6 +25279,15 @@
 "focus": "Crypto and web3, Biotech and life sciences",
 "latest_year": null,
 "stage": "Pre-seed, Seed",
+"status": "ok"
+},
+"startupchile.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
 "status": "ok"
 },
 "startuplab.no": {
@@ -23984,6 +25336,15 @@
 "stage": "",
 "status": "ok"
 },
+"startupyard.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Data and analytics, Crypto and web3, Cybersecurity, Fintech, Education",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed",
+"status": "ok"
+},
 "steamworks.vc": {
 "checked": "2026-11-13",
 "dead_runs": 3,
@@ -24024,6 +25385,15 @@
 "focus": "Deep tech and hardware",
 "latest_year": 2026,
 "stage": "",
+"status": "ok"
+},
+"stlouisarchangels.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Food and agriculture",
+"latest_year": 2024,
+"stage": "Seed",
 "status": "ok"
 },
 "stoicvc.com.au": {
@@ -24317,6 +25687,15 @@
 "stage": "",
 "status": "ok"
 },
+"svangel.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Health",
+"latest_year": 2026,
+"stage": "Seed, Growth",
+"status": "ok"
+},
 "svlatamfund.co": {
 "check": "",
 "checked": "2026-11-13",
@@ -24332,6 +25711,15 @@
 "dead_runs": 0,
 "focus": "Consumer",
 "latest_year": 2025,
+"stage": "",
+"status": "ok"
+},
+"swanimpact.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, Education, Climate and energy",
+"latest_year": null,
 "stage": "",
 "status": "ok"
 },
@@ -24523,6 +25911,15 @@
 "dead_runs": 3,
 "status": "dead"
 },
+"tamarind-hill.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, SaaS and enterprise software, AI, Mobility and logistics",
+"latest_year": 2024,
+"stage": "Seed",
+"status": "ok"
+},
 "tandemcap.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -24633,11 +26030,29 @@
 "dead_runs": 0,
 "status": "blocked"
 },
+"tcaventuregroup.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Climate and energy, Fintech, Health, Education, Consumer, AI",
+"latest_year": 2026,
+"stage": "Seed",
+"status": "ok"
+},
 "tcg.co": {
 "check": "",
 "checked": "2026-11-13",
 "dead_runs": 0,
 "focus": "Education, Climate and energy",
+"latest_year": 2026,
+"stage": "Growth",
+"status": "ok"
+},
+"tcv.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
 "latest_year": 2026,
 "stage": "Growth",
 "status": "ok"
@@ -24788,6 +26203,15 @@
 "stage": "Seed, Series A",
 "status": "ok"
 },
+"teec-angel.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": 2010,
+"stage": "Seed",
+"status": "ok"
+},
 "tektonventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -24804,6 +26228,16 @@
 "focus": "Deep tech and hardware, Climate and energy, AI",
 "latest_year": null,
 "stage": "Pre-seed, Series A",
+"status": "ok"
+},
+"telesoftvc.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": 2021,
+"moved_to": "telesoft.ai",
+"stage": "",
 "status": "ok"
 },
 "tellurideventurefund.com": {
@@ -24865,6 +26299,15 @@
 "latest_year": 2024,
 "moved_to": "tenoneten.com",
 "stage": "Pre-seed, Seed, Series A, Series B",
+"status": "ok"
+},
+"tensor.ventures": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Deep tech and hardware, AI, Health, Education",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed",
 "status": "ok"
 },
 "tera.vc": {
@@ -24944,6 +26387,15 @@
 "checked": "2026-11-13",
 "dead_runs": 3,
 "status": "dead"
+},
+"thebaobabnetwork.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
 },
 "thecleanfight.com": {
 "check": "",
@@ -25091,6 +26543,15 @@
 "stage": "",
 "status": "ok"
 },
+"theohiofund.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Health, Real estate and proptech, Climate and energy",
+"latest_year": 2025,
+"stage": "Seed",
+"status": "ok"
+},
 "theproject.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -25181,6 +26642,15 @@
 "stage": "",
 "status": "ok"
 },
+"thirdrockventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Biotech and life sciences, Health, Climate and energy",
+"latest_year": 2023,
+"stage": "Seed",
+"status": "ok"
+},
 "thirdsphere.com": {
 "check": "$250K\u2013$1M",
 "checked": "2026-11-13",
@@ -25236,6 +26706,15 @@
 "stage": "Pre-seed, Seed, Series A, Growth",
 "status": "ok"
 },
+"thrivecap.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "thursday.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -25271,6 +26750,24 @@
 "focus": "AI, Gaming and sports",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed, Series A, Series B",
+"status": "ok"
+},
+"tidemarkcap.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, SaaS and enterprise software",
+"latest_year": 2026,
+"stage": "Growth",
+"status": "ok"
+},
+"tigerglobal.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "Growth",
 "status": "ok"
 },
 "tilia.vc": {
@@ -25525,6 +27022,11 @@
 "stage": "",
 "status": "ok"
 },
+"treeo.vc": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
+},
 "trellisroad.com": {
 "checked": "2026-11-13",
 "dead_runs": 3,
@@ -25755,6 +27257,15 @@
 "stage": "",
 "status": "ok"
 },
+"twilio.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Health, Fintech, Education",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "twineventures.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -25805,6 +27316,15 @@
 "stage": "",
 "status": "ok"
 },
+"tysonfoods.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Food and agriculture, Climate and energy",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
 "u2v.vc": {
 "check": "",
 "checked": "2026-11-13",
@@ -25813,6 +27333,11 @@
 "latest_year": null,
 "stage": "",
 "status": "ok"
+},
+"uaventurecap.com": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
 },
 "ubs.com": {
 "check": "",
@@ -26045,6 +27570,15 @@
 "stage": "",
 "status": "ok"
 },
+"unusual.vc": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Cybersecurity",
+"latest_year": 2025,
+"stage": "Pre-seed, Seed, Series A",
+"status": "ok"
+},
 "up2398.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -26145,6 +27679,15 @@
 "focus": "Climate and energy, Mobility and logistics",
 "latest_year": 2026,
 "stage": "",
+"status": "ok"
+},
+"usv.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Education, Deep tech and hardware",
+"latest_year": 2026,
+"stage": "Seed, Series A",
 "status": "ok"
 },
 "usvp.com": {
@@ -26550,6 +28093,24 @@
 "stage": "Pre-seed, Seed, Series A",
 "status": "ok"
 },
+"venturekick.ch": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
+"status": "ok"
+},
+"ventures.adb.org": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Climate and energy, Fintech, SaaS and enterprise software, Mobility and logistics, Food and agriculture",
+"latest_year": 2026,
+"stage": "Seed",
+"status": "ok"
+},
 "ventures.citi.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -26599,6 +28160,29 @@
 "focus": "Deep tech and hardware, AI, Fintech, Cybersecurity, Climate and energy",
 "latest_year": 2026,
 "stage": "Pre-seed, Seed, Series A, Series B, Growth",
+"status": "ok"
+},
+"ventures.workday.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, SaaS and enterprise software",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
+},
+"venturesouth.vc": {
+"checked": "2026-12-04",
+"dead_runs": 0,
+"status": "blocked"
+},
+"venturespark.asia": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Health, Gaming and sports, Food and agriculture, Education, E-commerce and marketplaces",
+"latest_year": 2026,
+"stage": "Pre-seed, Seed",
 "status": "ok"
 },
 "venturesplatform.com": {
@@ -26669,6 +28253,15 @@
 "latest_year": null,
 "stage": "Seed, Series A",
 "status": "dead"
+},
+"versantventures.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "Biotech and life sciences",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
 },
 "versionone.vc": {
 "check": "",
@@ -27071,6 +28664,15 @@
 "stage": "",
 "status": "ok"
 },
+"voloventures.co": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI",
+"latest_year": null,
+"stage": "Seed",
+"status": "ok"
+},
 "volta.ventures": {
 "check": "",
 "checked": "2026-11-13",
@@ -27190,6 +28792,15 @@
 "checked": "2026-11-13",
 "dead_runs": 3,
 "status": "dead"
+},
+"vynncapital.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "E-commerce and marketplaces, Mobility and logistics, SaaS and enterprise software, Fintech, Data and analytics, Climate and energy",
+"latest_year": 2026,
+"stage": "",
+"status": "ok"
 },
 "waed.net": {
 "checked": "2026-11-13",
@@ -27373,6 +28984,15 @@
 "stage": "Seed, Growth",
 "status": "ok"
 },
+"westboundequity.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "AI, Climate and energy",
+"latest_year": 2024,
+"stage": "Pre-seed, Series A",
+"status": "ok"
+},
 "westcapadv.com": {
 "check": "",
 "checked": "2026-11-13",
@@ -27477,6 +29097,15 @@
 "stage": "",
 "status": "ok"
 },
+"wilsonhillvc.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "Seed",
+"status": "ok"
+},
 "wind.capital": {
 "check": "",
 "checked": "2026-11-13",
@@ -27554,6 +29183,15 @@
 "focus": "AI, Climate and energy, Deep tech and hardware, E-commerce and marketplaces, Health",
 "latest_year": 2024,
 "stage": "Pre-seed, Seed, Series A, Growth",
+"status": "ok"
+},
+"wischoff.com": {
+"check": "",
+"checked": "2026-12-04",
+"dead_runs": 0,
+"focus": "",
+"latest_year": null,
+"stage": "",
 "status": "ok"
 },
 "wiscpartners.com": {
@@ -28038,6 +29676,11 @@
 "latest_year": 2026,
 "stage": "Pre-seed, Seed",
 "status": "ok"
+},
+"zeeprime.capital": {
+"checked": "2026-12-04",
+"dead_runs": 1,
+"status": "dead"
 },
 "zeevventures.com": {
 "check": "",
