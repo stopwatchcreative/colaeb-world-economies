@@ -189,6 +189,13 @@
   }
   // Hidden fields so the Webflow submission (and the follow-up email automation) carries the matches.
   var EMAIL_TOP = 25;
+  // Plan pitch carried into the matches email right after the list: founders who just raised are the best plan buyers.
+  var RAISED_HTML = '<div style="margin:24px 0;padding:20px 22px;border-radius:12px;background:#0B1220;color:#ffffff">' +
+    '<p style="margin:0 0 6px;font:600 12px/1.2 monospace;letter-spacing:.12em;text-transform:uppercase;color:#F7A86B">Just raised?</p>' +
+    '<p style="margin:0;font-size:22px;line-height:1.25;font-weight:700;color:#ffffff">Now reach customers.</p>' +
+    '<p style="margin:8px 0 14px;font-size:15px;line-height:1.5;color:#C9D3E0">Founders who just closed a round use Colaeb to turn capital into revenue: promotion to 30,000+ professionals and businesses, warm introductions to buyers and partners, and advertising across a 50K+ social audience.</p>' +
+    '<a href="https://colaeb.com/#plans" style="display:inline-block;padding:12px 18px;border-radius:8px;background:#F37A23;color:#0B1220;font-weight:700;text-decoration:none">See Colaeb plans</a>' +
+    ' &nbsp;<a href="https://colaeb.com/advertise" style="color:#F7A86B;font-weight:700">Advertise to the network</a></div>';
   function hidden(form, name, label) {
     var f = form.querySelector('[name="' + name + '"]');
     if (!f) { f = document.createElement("textarea"); f.name = name; f.setAttribute("data-name", label); f.style.display = "none"; f.setAttribute("aria-hidden", "true"); f.tabIndex = -1; form.appendChild(f); }
@@ -204,7 +211,7 @@
     hidden(form, "matches_html", "matches_html").value = "<ol>" + all.slice(0, EMAIL_TOP).map(function (m) {
       var esc = function (t) { return String(t || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
       return '<li><a href="' + esc(m.r.website) + '">' + esc(m.r.name) + "</a> &middot; " + esc([m.r.industry, m.r.place || m.r.country].filter(Boolean).join(", ")) + (m.why && m.why.length ? "<br><small>" + esc(m.why.join(" · ")) + "</small>" : "") + "</li>";
-    }).join("") + "</ol>";
+    }).join("") + "</ol>" + RAISED_HTML;
     return { q: q, all: all };
   }
 

@@ -14,7 +14,7 @@
     "fb8463852fba1ef8be6d81c27553a345ce048b03/investors/ticker.min.js",
     "f36d91e855850aeb700ec5c26fc8f42f97add17b/investors/page.min.js"
   ];
-  var FILES = ["network/cn.min.js", "investors/match.min.js", "investors/submit.min.js", "investors/extras.min.js", "investors/ticker.min.js", "investors/page.min.js"];
+  var FILES = ["network/cn.min.js", "investors/match.min.js", "investors/submit.min.js", "investors/extras.min.js", "investors/ticker.min.js", "investors/page.min.js", "web/plan-cta.min.js"];
   var started = false;
   function run(sha) {
     if (started) return; started = true;
