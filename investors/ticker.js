@@ -5,8 +5,8 @@
    If the fetch fails, nothing is shown. */
 (function () {
   "use strict";
-  // Not shown on the main /investors page (removed Dec 2026); list pages keep it.
-  if (/^\/investors\/?$/.test(location.pathname)) return;
+  // Removed from all investor pages (Dec 2026). Kept in the repo in case it comes back.
+  return;
   var SRC = "https://www.yourinfodaily.com/p/t/business";
   var BASE = "https://www.yourinfodaily.com";
   var MAX = 12;
