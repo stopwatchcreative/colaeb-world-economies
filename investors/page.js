@@ -80,3 +80,14 @@
     var f = document.getElementById("cnl-status"); if (f) setTimeout(function () { f.focus({ preventScroll: true }); }, 700);
   }, true);
 })();
+
+/* Plan CTA ("Just raised? Now reach customers."): loaded from the same commit as this file, so pages
+   whose browser still caches an older loader.min.js get it too. web/plan-cta.js skips itself if already loaded. */
+(function () {
+  if (window.__colaebPlanCta) return;
+  var me = document.currentScript && document.currentScript.src;
+  var m = me && me.match(/^(.*@[0-9a-f]{40}\/)investors\/page\.min\.js/);
+  var s = document.createElement("script");
+  s.src = (m ? m[1] : "https://cdn.jsdelivr.net/gh/stopwatchcreative/colaeb-world-economies@main/") + "web/plan-cta.min.js";
+  s.async = true; document.body.appendChild(s);
+})();
