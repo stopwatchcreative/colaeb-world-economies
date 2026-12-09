@@ -751,7 +751,7 @@
     var d = new Date(state.ed.generated).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
     el.innerHTML = ""; el.appendChild(h("div", { class: "wer-wrap" }, [h("div", { class: "wer-footer-line" }, [
       h("div", {}, [h("div", { text: "A Colaeb Annual Report · " + EDITION + " Edition · Data compiled " + d }), h("div", { text: "Next edition expected " + (state.ed.next_edition_expected || "") })]),
-      h("div", { class: "wer-actions", style: "margin:0" }, [h("a", { class: "wer-btn", href: SITE + "/", text: "Join the Colaeb network" }), h("a", { class: "wer-btn wer-btn-accent", href: SITE + "/capital", text: "Explore Colaeb Capital" })])])]));
+      h("div", { class: "wer-actions", style: "margin:0" }, [h("a", { class: "wer-btn", href: SITE + "/", text: "Join the Colaeb network" }), h("a", { class: "wer-btn wer-btn-accent", href: SITE + "/capital", text: "Explore business funding" })])])]));
   }
 
   // ------------------------------------------------------------ country page
