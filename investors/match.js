@@ -194,7 +194,7 @@
     '<p style="margin:0 0 6px;font:600 12px/1.2 monospace;letter-spacing:.12em;text-transform:uppercase;color:#F7A86B">Just raised?</p>' +
     '<p style="margin:0;font-size:22px;line-height:1.25;font-weight:700;color:#ffffff">Now reach customers.</p>' +
     '<p style="margin:8px 0 14px;font-size:15px;line-height:1.5;color:#C9D3E0">Founders who just closed a round use Colaeb to turn capital into revenue: promotion to 30,000+ professionals and businesses, warm introductions to buyers and partners, and advertising across a 50K+ social audience.</p>' +
-    '<a href="https://colaeb.com/#plans" style="display:inline-block;padding:12px 18px;border-radius:8px;background:#F37A23;color:#0B1220;font-weight:700;text-decoration:none">See Colaeb plans</a>' +
+    '<a href="https://colaeb.com/#plans" style="display:inline-block;padding:12px 18px;border-radius:8px;background:#F37A23;color:#0B1220;font-weight:700;text-decoration:none">See plans</a>' +
     ' &nbsp;<a href="https://colaeb.com/advertise" style="color:#F7A86B;font-weight:700">Advertise to the network</a></div>';
   function hidden(form, name, label) {
     var f = form.querySelector('[name="' + name + '"]');
