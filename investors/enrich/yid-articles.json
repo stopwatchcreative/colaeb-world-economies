@@ -205,6 +205,12 @@
 "t": "Bites Raises $40M Series A Led by PeakSpan for AI Frontline Training",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/bites-raises-6m-seed-google-ventures-ai-food-ordering": {
+"d": "2026-12-13",
+"m": {},
+"t": "Grubhub Co-Founder's AI Food Ordering Startup Bites Raises $6 Million Seed From GV",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/blacksmith-raises-66m-series-c-led-by-sequoia-hits-1b-valuation-as-ai-written-code-surges": {
 "d": "2026-10-22",
 "m": {},
@@ -300,6 +306,12 @@
 "d": "2026-10-16",
 "m": {},
 "t": "Caregiver Burnout Is Real. Respite Care Gives Richmond Families a Break",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/ceres-emerges-stealth-65m-photonic-chips-ai-inference": {
+"d": "2026-12-13",
+"m": {},
+"t": "Ceres Emerges From Stealth With $65 Million to Build Photonic Chips for AI Inference",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/circularity-fuels-raises-7-million-seed-dairy-biogas-jet-fuel": {
@@ -484,6 +496,15 @@
 "n:antler": "led"
 },
 "t": "Dispatch Network Raises ~$525K Pre-Seed Led by Antler India",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/dotfile-raises-12m-series-a-compliance-automation-us-expansion": {
+"d": "2026-12-13",
+"m": {
+"h:companyon.vc": "led",
+"h:seaya.vc": "in"
+},
+"t": "Paris Regtech Dotfile Raises $12 Million Series A to Automate Compliance and Expand to the US",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/dream-raises-17m-seed-backed-by-a16z-to-build-ai-designed-buildings": {
@@ -677,6 +698,17 @@
 "d": "2026-11-05",
 "m": {},
 "t": "Form5 Raises $50K, Launches Patented Bike Arm Adapter for Kids",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/formal-raises-35m-series-a-a16z-ai-agent-access-security": {
+"d": "2026-12-13",
+"m": {
+"h:a16z.com": "led",
+"h:definitioncap.com": "in",
+"h:thrivecap.com": "in",
+"h:ycombinator.com": "in"
+},
+"t": "Formal Raises $35 Million Series A From a16z to Control What AI Agents Can Access",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/from-digital-skills-to-career-growth-atlanta-leader-launches-new-professional-development-initiative": {
@@ -1202,6 +1234,12 @@
 "t": "NatureSelect.ai Tops $100M in Funding With 5Y Capital-Backed Series A+",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/navi-raises-100m-series-b-elevation-capital-prosus": {
+"d": "2026-12-13",
+"m": {},
+"t": "Navi Raises $100 Million Series B Led by Elevation Capital and Prosus",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/nebuly-21m-series-a-planven-enterprise-ai-roi": {
 "d": "2026-11-14",
 "m": {
@@ -1255,6 +1293,12 @@
 "h:m-ventures.com": "in"
 },
 "t": "Nouscom Raises $135M Series D to Advance Cancer Interception Vaccine for Lynch Syndrome",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/novo-holdings-invests-50m-connect-and-heal-india-healthcare": {
+"d": "2026-12-13",
+"m": {},
+"t": "Novo Holdings Invests $50 Million in Indian Family Healthcare Platform Connect & Heal",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/nvidia-backed-yc-startup-madrone-raises-500k-seed-to-cool-ai-data-centers-without-chillers": {
@@ -1340,6 +1384,14 @@
 "t": "Opentrons Raises $40M Series E Led by Avego for AI-Driven Lab Robots",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/opmed-raises-30m-series-b-viola-growth-hospital-operations-ai": {
+"d": "2026-12-13",
+"m": {
+"h:grovevc.com": "in"
+},
+"t": "Opmed Raises $30 Million Series B to Scale AI Operations Platform for Hospitals",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/optain-health-13m-morningside-insight-ai-retinal-screening": {
 "d": "2026-12-03",
 "m": {
@@ -1396,6 +1448,14 @@
 "h:portfolia.co": "in"
 },
 "t": "PinkDx Raises $45 Million Series B to Launch Non-Invasive Endometrial Cancer Test",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/polipoli-raises-7m-series-b-govtech-ai-policy-japan": {
+"d": "2026-12-13",
+"m": {
+"h:ut-ec.co.jp": "led"
+},
+"t": "Japanese GovTech Startup PoliPoli Raises About $7 Million Series B to Build AI Policy Tools",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/polygrade-raises-6-3m-seed-to-automate-home-warranty-claims-with-ai": {
@@ -1486,6 +1546,15 @@
 "h:ycombinator.com": "in"
 },
 "t": "Reflex Raises $14M Series A to Replace Off-the-Shelf Software With AI",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/reflexivity-raises-52m-series-c-lseg-ai-investment-research": {
+"d": "2026-12-13",
+"m": {
+"h:generalcatalyst.com": "in",
+"h:greycroft.com": "in"
+},
+"t": "Reflexivity Raises $52 Million Series C Led by LSEG for AI Investment Research",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/revragai-raises-25-million-to-replace-bank-call-centers-with-ai-agents-and-its-coming-to-the-us": {
@@ -1608,6 +1677,14 @@
 "d": "2026-11-09",
 "m": {},
 "t": "Shield AI Lines Up $2.5B in Equity and Debt to Buy Radar Maker Echodyne",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/silq-raises-43m-saudi-fintech-b2b-commerce-gcc-expansion": {
+"d": "2026-12-13",
+"m": {
+"h:fasanara.com": "in"
+},
+"t": "Saudi Fintech SILQ Raises $43 Million to Expand B2B Commerce and SME Financing Across the GCC",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/singapores-ailytics-raises-74m-series-a-to-expand-vision-ai-for-industrial-safety": {
@@ -1916,6 +1993,14 @@
 "t": "Two-Time Crypto Exit Founder's Ulys Raises $4M Led by Streamlined Ventures for an AI Assistant That Trades Tokenized Stocks",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/uber-leads-125m-investment-mottu-brazil-unicorn-motorcycle-rental": {
+"d": "2026-12-13",
+"m": {
+"h:valorep.com": "in"
+},
+"t": "Uber Leads $125 Million Investment in Mottu, Making the Brazilian Motorcycle Rental Startup a Unicorn",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/unsiloed-ai-7-5m-seed-felicis-document-parsing-ai-agents": {
 "d": "2026-11-24",
 "m": {
@@ -1997,6 +2082,14 @@
 "d": "2026-12-08",
 "m": {},
 "t": "Virginia's Backgrounder Raises $2M Pre-Seed Led by Paladin Capital to Stop AI Scams Before Victims Lose Money",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/vivace-therapeutics-140m-series-e-vt3989-phase-3-mesothelioma": {
+"d": "2026-12-13",
+"m": {
+"h:frazierhealthcare.com": "led"
+},
+"t": "Vivace Therapeutics Closes $140 Million Series E to Take Mesothelioma Drug VT3989 Into Phase 3",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/volare-raises-8m-as-finlands-5000-tonne-insect-protein-factory-opens": {
