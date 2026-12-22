@@ -211,6 +211,15 @@
 .nd-cta .nd-btn:not(.is-org){background:transparent;border-color:rgba(255,255,255,.28);color:#fff}
 .nd-cta .nd-btn:not(.is-org):hover{border-color:#fff}
 
+/* homepage showcase */
+.nd-show{padding:96px 0;background:#FBFAF7}
+.nd-show .nd-head{align-items:center}
+.nd-show .nd-stats{justify-content:flex-start;color:var(--mut);margin-top:14px}
+.nd-show .nd-stats b{color:var(--ink)}
+.nd-show-acts{display:flex;flex-wrap:wrap;gap:10px}
+.nd-show .nd-cats{margin:4px 0 22px}
+@media (max-width:767px){.nd-show{padding:64px 0}}
+
 /* old layout parts replaced by this one; the globe keeps its map but not its own search and chips */
 [data-cn=globe] .cn-search,[data-cn=globe] .cn-controls,.cn-masthead,[data-cn=spotlight],.cn-page>.cn-wrap,[data-cn=directory],.cn-promo,.cnd{display:none!important}
 .cn-page{background:var(--nd-bg,#fff)}

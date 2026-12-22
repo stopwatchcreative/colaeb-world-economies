@@ -67,9 +67,9 @@
     return (el.textContent || "").trim();
   }
   function flag(item, name) { var el = item.querySelector('[data-cn-field="' + name + '"]'); return !!el && !el.classList.contains("w-condition-invisible") && !el.classList.contains("w-dyn-bind-empty") && !/^(false|no|0)$/i.test((el.textContent || "").trim()); }
-  function read() {
+  function read(root) {
     var seen = {}, out = [], spot = CFG.spotlight || [];
-    document.querySelectorAll("[data-cn-source]").forEach(function (src) {
+    (root || document).querySelectorAll("[data-cn-source]").forEach(function (src) {
       src.querySelectorAll(".w-dyn-item, [data-cn-item]").forEach(function (it) {
         var f = function (n) { return field(it, n); };
         var name = f("name"), web = f("website"); if (!name || !web) return; // members without a website are not shown
@@ -198,7 +198,7 @@
     catRows.push(rowEl);
   }
   function syncCats() { catRows.forEach(function (r) { r.querySelectorAll(".nd-cat").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-k") === S.cat)); }); }); }
-  function setCat(k, jump) { S.cat = k; S.page = 1; syncCats(); paintDir(); setQ(); if (jump) scrollTo(document.getElementById("nd-directory")); }
+  function setCat(k, jump) { if (!D.grid) { location.href = (ND.networkUrl || "/network") + (k !== "all" ? "?cat=" + encodeURIComponent(k) : "") + "#nd-directory"; return; } S.cat = k; S.page = 1; syncCats(); paintDir(); setQ(); if (jump) scrollTo(document.getElementById("nd-directory")); }
 
   // ---------------------------------------------------------------- directory
   var D = {};
@@ -284,7 +284,13 @@
 
   // ---------------------------------------------------------------- boot
   function boot() {
-    S.items = read().sort(rec);
+    // Pages without the hidden lists (e.g. the homepage showcase) read them from /network.
+    if (!document.querySelector("[data-cn-source]") && document.querySelector("[data-nd]")) {
+      fetch(ND.sourceUrl || "/network", { credentials: "same-origin" }).then(function (r) { return r.text(); }).then(function (html) { start(read(new DOMParser().parseFromString(html, "text/html"))); }).catch(function (e) { console.warn("[nd] could not load members", e); });
+    } else start(read());
+  }
+  function start(items) {
+    S.items = items.sort(rec);
     if (!S.items.length) return;
     S.q = qp("q") || ""; S.cat = qp("cat") || "all"; S.page = Math.max(1, parseInt(qp("page"), 10) || 1);
     if (S.cat !== "all" && !S.items.some(function (r) { return r.industry === S.cat; })) S.cat = "all";
@@ -295,7 +301,6 @@
     document.querySelectorAll("[data-nd-num]").forEach(function (el) { var k = el.getAttribute("data-nd-num"); if (k in nums) el.textContent = fmt(nums[k]); });
 
     document.querySelectorAll('[data-nd="cats"]').forEach(paintCats);
-    document.querySelectorAll('[data-nd="today"]').forEach(paintToday);
     document.querySelectorAll('[data-nd="clock"]').forEach(paintClock);
     document.querySelectorAll('[data-nd="topcats"]').forEach(function (m) { m.innerHTML = ""; m.classList.add("nd-topcats"); cats().slice(0, 6).forEach(function (c) { m.appendChild(h("button", { type: "button", onclick: function () { setCat(c.k, true); } }, [h("span", { text: c.k }), h("small", { text: fmt(c.n) + " members" })])); }); });
     document.querySelectorAll('[data-nd="featured"]').forEach(function (m) {
@@ -303,6 +308,10 @@
       m.innerHTML = ""; m.classList.add("nd-feat-grid"); f.forEach(function (r) { m.appendChild(card(r)); });
     });
     document.querySelectorAll('[data-nd="dir"]').forEach(buildDir);
+    document.querySelectorAll('[data-nd="showcase"]').forEach(function (m) { m.innerHTML = ""; m.classList.add("nd-grid"); S.items.slice(0, +m.getAttribute("data-nd-max") || 8).forEach(function (r) { m.appendChild(card(r)); }); });
+    // after the sidebar is filled, so the list can grow to its height; again once web fonts settle
+    document.querySelectorAll('[data-nd="today"]').forEach(paintToday);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { document.querySelectorAll('[data-nd="today"]').forEach(paintToday); });
     searchBoxes().forEach(function (i) { i.value = S.q; });
     wireSearch();
     paintDir();
