@@ -114,6 +114,7 @@
     box.appendChild(img);
     return box;
   }
+  function blurb(r) { return r.summary || ((/^[aeiou]/i.test(r.industry) ? "An " : "A ") + r.industry.toLowerCase() + " member of the Colaeb Network" + (r.place ? ", based in " + r.place : "") + "."); }
   function verBadge() { return h("span", { class: "nd-badge is-ver", title: "Colaeb Verified: our team has spoken with this member directly", html: ICON.check + "Verified" }); }
   function featBadge() { return h("span", { class: "nd-badge is-feat", text: "★ Featured" }); }
   function introHref(r) { return "mailto:" + INTRO + "?subject=" + encodeURIComponent("Intro request: " + r.name) + "&body=" + encodeURIComponent("Hi Colaeb team,\n\nI found " + r.name + " in the Colaeb Network (colaeb.com" + r.url + ") and would like an introduction.\n\nMy name:\nCompany:\nWhat I'd like to discuss:\n\nThanks,"); }
@@ -131,7 +132,7 @@
     return h("article", { class: "nd-card" + (r.featured ? " is-feat" : "") }, [cover,
       h("div", { class: "nd-body" }, [
         h("h3", { class: "nd-name" }, [h("a", { href: r.url, text: r.name }), ext(r)]),
-        h("p", { class: "nd-sum", text: r.summary || ("Colaeb member in " + r.industry + ".") }),
+        h("p", { class: "nd-sum", text: blurb(r) }),
         h("button", { class: "nd-tagline", type: "button", title: "Show all " + r.industry, text: r.industry, onclick: function () { setCat(r.industry, true); } }),
         chips,
         h("div", { class: "nd-card-foot" }, [
@@ -148,7 +149,7 @@
       h("a", { href: r.url, "aria-hidden": "true", tabindex: "-1" }, [logo(r)]),
       h("div", {}, [
         h("h3", { class: "nd-row-name" }, [h("a", { href: r.url, text: (i + 1) + ". " + r.name }), r.verified ? verBadge() : null, h("span", { class: "nd-badge is-today", text: "On today" })]),
-        h("p", { class: "nd-row-sum", text: r.summary }), meta
+        h("p", { class: "nd-row-sum", text: blurb(r) }), meta
       ]),
       h("div", { class: "nd-acts" }, [
         h("a", { class: "nd-act is-intro", href: introHref(r), title: "Request an intro", html: ICON.intro + "<span>Intro</span>" }),
@@ -191,7 +192,7 @@
       for (var i = 0; i < words.length; i++) if (r.hay.indexOf(words[i]) < 0) return false;
       return true;
     });
-    var by = { rec: rec, az: function (a, b) { return a.name.localeCompare(b.name); }, place: function (a, b) { return (a.country + a.city).localeCompare(b.country + b.city) || a.name.localeCompare(b.name); } }[S.sort] || rec;
+    var by = { rec: function (a, b) { return (b.verified - a.verified) || (!!b.summary - !!a.summary) || a.name.localeCompare(b.name); }, az: function (a, b) { return a.name.localeCompare(b.name); }, place: function (a, b) { return (a.country + a.city).localeCompare(b.country + b.city) || a.name.localeCompare(b.name); } }[S.sort] || rec;
     return out.sort(by);
   }
   function buildDir(mount) {

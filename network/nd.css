@@ -1,10 +1,10 @@
 /* Colaeb Network directory (nd): the colaeb.com/network layout. Script: nd.js. Data: the hidden Network CMS lists ([data-cn-source]). */
 .nd{--ink:#0B1220;--ink2:#2A3442;--mut:#5A6575;--mut2:#8A94A3;--line:#E6E8EC;--bg:#F6F7F9;--org:#F37A23;--org-d:#C2570C;--org-s:#FFF1E6;--org-b:#F7C9A4;--grn:#1F9D55;--grn-s:#E8F7EE;--r:18px;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
-.nd *,.nd *:before,.nd *:after{box-sizing:border-box}
-.nd h1,.nd h2,.nd h3,.nd h4,.nd p,.nd ol,.nd ul,.nd dl{margin:0;padding:0}
-.nd ol,.nd ul{list-style:none}
-.nd a{color:inherit;text-decoration:none}
-.nd button{font:inherit;color:inherit;cursor:pointer}
+:where(.nd) *,:where(.nd) *:before,:where(.nd) *:after{box-sizing:border-box}
+:where(.nd) :where(h1,h2,h3,h4,p,ol,ul,dl){margin:0;padding:0}
+:where(.nd) :where(ol,ul){list-style:none}
+:where(.nd) a{color:inherit;text-decoration:none}
+:where(.nd) button{font:inherit;color:inherit;cursor:pointer;margin:0}
 .nd-w{max-width:1240px;margin:0 auto;padding:0 24px}
 .nd-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .nd :focus-visible{outline:2px solid var(--org);outline-offset:2px;border-radius:8px}
@@ -92,6 +92,8 @@
 .nd-timer b{font-variant-numeric:tabular-nums;color:var(--ink);font-size:15px}
 .nd-box.is-dark{background:#0B1220;border-color:#0B1220;color:#fff;position:relative;overflow:hidden}
 .nd-box.is-dark:after{content:"";position:absolute;width:240px;height:240px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(closest-side,rgba(243,122,35,.55),transparent)}
+.nd-box.is-dark>*{position:relative;z-index:1}
+.nd-box.is-dark:after{z-index:0}
 .nd-box.is-dark p{color:#B6C0CD}
 .nd-box.is-dark .nd-btn{margin-top:16px;position:relative;z-index:1}
 .nd-checks{margin-top:12px;display:grid;gap:7px;font-size:14px;color:#DDE3EA}
@@ -209,8 +211,8 @@
 .nd-cta .nd-btn:not(.is-org){background:transparent;border-color:rgba(255,255,255,.28);color:#fff}
 .nd-cta .nd-btn:not(.is-org):hover{border-color:#fff}
 
-/* old layout parts replaced by this one */
-.cn-masthead,[data-cn=spotlight],.cn-page>.cn-wrap,[data-cn=directory],.cn-promo,.cnd{display:none!important}
+/* old layout parts replaced by this one; the globe keeps its map but not its own search and chips */
+[data-cn=globe] .cn-search,[data-cn=globe] .cn-controls,.cn-masthead,[data-cn=spotlight],.cn-page>.cn-wrap,[data-cn=directory],.cn-promo,.cnd{display:none!important}
 .cn-page{background:var(--nd-bg,#fff)}
 
 /* ---------- responsive ---------- */
