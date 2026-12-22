@@ -9,6 +9,7 @@
  *   [data-nd=featured]  featured member cards (CN_CONFIG.spotlight slugs, in order)
  *   [data-nd=dir]       the full directory: tabs, search, sort, card grid, pages
  * Search inputs: [data-nd-search]. The globe is still drawn by cn.js ([data-cn=globe]).
+ * Order: ND_CONFIG.paying (active paying members, in order) comes first everywhere members are ranked.
  * URL: ?q=<text>  ?cat=<industry>  ?page=<n>   (?member=<slug> is handled by cn.js)
  */
 (function () {
@@ -19,6 +20,7 @@
   var INTRO = ND.introEmail || "manny@colaeb.com";
   var REDUCED = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var TONES = [["#0F766E", "#14B8A6"], ["#1D4ED8", "#60A5FA"], ["#B4520C", "#F59E0B"], ["#7C3AED", "#C084FC"], ["#BE123C", "#FB7185"], ["#0B1220", "#465A69"], ["#15803D", "#4ADE80"], ["#9A3412", "#FB923C"], ["#334155", "#94A3B8"], ["#0E7490", "#67E8F9"]];
+  var PAY = ND.paying || []; // active paying members (slugs), highest priority first
   var S = { items: [], cat: "all", q: "", tab: "all", sort: "rec", page: 1 };
 
   // ---------------------------------------------------------------- helpers
@@ -75,6 +77,7 @@
         var city = f("city"), country = f("country"), city2 = f("city2");
         var r = { name: name, slug: slug, type: f("type") || "Client", industry: f("industry") || "Other", city: city, city2: city2, country: country,
           summary: f("summary"), website: web, logo: f("logo"), verified: flag(it, "verified"), url: f("url") || (CFG.profileBase || "/network/").replace(/\/?$/, "/") + slug };
+        r.pay = PAY.indexOf(slug); r.paying = r.pay > -1;
         r.spot = spot.indexOf(slug); r.featured = r.spot > -1 || flag(it, "featured");
         r.host = host(web);
         r.place = [[city, city2].filter(Boolean).join(" · "), country].filter(Boolean).join(", ");
@@ -84,7 +87,8 @@
     });
     return out;
   }
-  function rec(a, b) { return (b.featured - a.featured) || (b.verified - a.verified) || a.name.localeCompare(b.name); }
+  function payRank(r) { return r.paying ? r.pay : 9999; }
+  function rec(a, b) { return (payRank(a) - payRank(b)) || (b.featured - a.featured) || (b.verified - a.verified) || a.name.localeCompare(b.name); }
 
   // ---------------------------------------------------------------- daily picks (same seeded rotation as the old "Today on the map")
   function dayIndex() {
@@ -192,7 +196,7 @@
       for (var i = 0; i < words.length; i++) if (r.hay.indexOf(words[i]) < 0) return false;
       return true;
     });
-    var by = { rec: function (a, b) { return (b.verified - a.verified) || (!!b.summary - !!a.summary) || a.name.localeCompare(b.name); }, az: function (a, b) { return a.name.localeCompare(b.name); }, place: function (a, b) { return (a.country + a.city).localeCompare(b.country + b.city) || a.name.localeCompare(b.name); } }[S.sort] || rec;
+    var by = { rec: function (a, b) { return (payRank(a) - payRank(b)) || (b.verified - a.verified) || (!!b.summary - !!a.summary) || a.name.localeCompare(b.name); }, az: function (a, b) { return a.name.localeCompare(b.name); }, place: function (a, b) { return (a.country + a.city).localeCompare(b.country + b.city) || a.name.localeCompare(b.name); } }[S.sort] || rec;
     return out.sort(by);
   }
   function buildDir(mount) {
@@ -280,7 +284,7 @@
     document.querySelectorAll('[data-nd="clock"]').forEach(paintClock);
     document.querySelectorAll('[data-nd="topcats"]').forEach(function (m) { m.innerHTML = ""; m.classList.add("nd-topcats"); cats().slice(0, 6).forEach(function (c) { m.appendChild(h("button", { type: "button", onclick: function () { setCat(c.k, true); } }, [h("span", { text: c.k }), h("small", { text: fmt(c.n) + " members" })])); }); });
     document.querySelectorAll('[data-nd="featured"]').forEach(function (m) {
-      var f = S.items.filter(function (r) { return r.featured; }).sort(function (a, b) { return (a.spot < 0 ? 99 : a.spot) - (b.spot < 0 ? 99 : b.spot); }).slice(0, ND.featuredMax || 4);
+      var f = S.items.filter(function (r) { return r.featured; }).sort(function (a, b) { return (payRank(a) - payRank(b)) || ((a.spot < 0 ? 99 : a.spot) - (b.spot < 0 ? 99 : b.spot)); }).slice(0, ND.featuredMax || 4);
       m.innerHTML = ""; m.classList.add("nd-feat-grid"); f.forEach(function (r) { m.appendChild(card(r)); });
     });
     document.querySelectorAll('[data-nd="dir"]').forEach(buildDir);
