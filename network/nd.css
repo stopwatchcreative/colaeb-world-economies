@@ -1,10 +1,10 @@
 /* Colaeb Network directory (nd): the colaeb.com/network layout. Script: nd.js. Data: the hidden Network CMS lists ([data-cn-source]). */
 .nd{--ink:#0B1220;--ink2:#2A3442;--mut:#5A6575;--mut2:#8A94A3;--line:#E6E8EC;--bg:#F6F7F9;--org:#F37A23;--org-d:#C2570C;--org-s:#FFF1E6;--org-b:#F7C9A4;--grn:#1F9D55;--grn-s:#E8F7EE;--r:18px;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
-:where(.nd) *,:where(.nd) *:before,:where(.nd) *:after{box-sizing:border-box}
-:where(.nd) :where(h1,h2,h3,h4,p,ol,ul,dl){margin:0;padding:0}
-:where(.nd) :where(ol,ul){list-style:none}
-:where(.nd) a{color:inherit;text-decoration:none}
-:where(.nd) button{font:inherit;color:inherit;cursor:pointer;margin:0}
+.nd :where(*),.nd :where(*):before,.nd :where(*):after{box-sizing:border-box}
+.nd :where(h1,h2,h3,h4,p,ol,ul,dl,li){margin:0;padding:0}
+.nd :where(ol,ul){list-style:none}
+.nd :where(a){color:inherit;text-decoration:none}
+.nd :where(button){font:inherit;color:inherit;cursor:pointer;margin:0}
 .nd-w{max-width:1240px;margin:0 auto;padding:0 24px}
 .nd-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .nd :focus-visible{outline:2px solid var(--org);outline-offset:2px;border-radius:8px}
@@ -220,7 +220,7 @@
 @media (max-width:991px){.nd-split{grid-template-columns:1fr}.nd-side{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.nd-grid,.nd-feat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nd-cta{grid-template-columns:1fr;padding:40px}}
 @media (max-width:767px){
 .nd-w{padding:0 16px}.nd-hero{padding:56px 0 28px}.nd-dek{font-size:16px}
-.nd-search{flex-wrap:wrap}.nd-search kbd{display:none}.nd-search button{min-height:46px;flex:1 1 100%}
+.nd-search{flex-wrap:wrap}.nd-search svg{top:31px}.nd-row-meta .nd-dot:before{display:none}.nd-row-meta{flex-direction:column;align-items:flex-start;gap:2px}.nd-search kbd{display:none}.nd-search button{min-height:46px;flex:1 1 100%}
 .nd-sec{padding-top:56px}
 .nd-row{grid-template-columns:48px minmax(0,1fr);gap:12px}.nd-row .nd-logo{width:48px;height:48px}.nd-acts{grid-column:2}.nd-act{flex-direction:row;height:38px;min-width:0;gap:6px}
 .nd-side{grid-template-columns:1fr}
