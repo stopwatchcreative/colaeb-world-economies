@@ -139,3 +139,13 @@ No custom code. Build with native elements bound to the collection:
 - Arcs connect every location to Colaeb HQ in Columbus. To change HQ, add before the script: `<script>window.CN_CONFIG={hq:{name:"Colaeb HQ",city:"Columbus, Ohio",lat:39.9612,lng:-82.9988}}</script>`
 - Countries with at least one business are shaded orange.
 - Map files (globe library, country shapes) load from the world-economies repo, so both pages share one cached copy.
+
+---
+
+## 6. Directory layout (Dec 22, 2026)
+
+The page now uses a directory-style layout drawn by `nd.js` + `nd.css`, reading the same hidden Network lists. cn.js still draws the globe.
+- Three HtmlEmbeds on the page hold the static markup (copies in `nd-embeds/`): hero (search, category pills, stats), main (Today on the Colaeb Network + sidebar, Member spotlight, directory, map heading) and end (why it's different, FAQ).
+- `window.ND_CONFIG = { introEmail, perDay, perPage }` in the page head. Spotlight members come from `CN_CONFIG.spotlight`.
+- The old masthead, spotlight, directory, join and promo blocks are hidden by nd.css, not deleted. daily.js and the old Verified badge script are no longer loaded.
+- Logos: CMS Logo field if set, otherwise the site's favicon, otherwise a colored monogram.
