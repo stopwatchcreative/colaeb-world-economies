@@ -97,13 +97,15 @@
     return Math.floor(Date.UTC(g("year"), g("month") - 1, g("day")) / 86400000);
   }
   function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
-  function todays(items) {
+  function todays(items, want) {
     var pool = items.filter(function (r) { return !r.featured; }).sort(function (a, b) { return a.slug < b.slug ? -1 : 1; });
     var n = pool.length, day = dayIndex(), out = [], cache = {};
     function order(c) { if (cache[c]) return cache[c]; var a = pool.slice(), r = rng(20261222 + c * 7919); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return (cache[c] = a); }
-    for (var k = 0; k < PER_DAY && k < n; k++) { var idx = day * PER_DAY + k; out.push(order(Math.floor(idx / n))[idx % n]); }
+    want = Math.max(want || 0, PER_DAY);
+    for (var k = 0; k < want && k < n; k++) { var idx = day * PER_DAY + k; out.push(order(Math.floor(idx / n))[idx % n]); }
     // verified members first within the day's picks
-    return out.sort(function (a, b) { return b.verified - a.verified; });
+    var head = out.slice(0, PER_DAY).sort(function (a, b) { return b.verified - a.verified; });
+    return head.concat(out.slice(PER_DAY));
   }
 
   // ---------------------------------------------------------------- pieces
@@ -163,6 +165,17 @@
         window.CN && CN.pick ? h("button", { class: "nd-act", type: "button", title: "See on the map", html: ICON.pin + "<span>Map</span>", onclick: function () { CN.pick(r.slug); } }) : null
       ])
     ]);
+  }
+
+  // Today's list: at least PER_DAY picks; on wide screens keep adding picks until the list is as tall as the sidebar beside it.
+  function paintToday(m) {
+    var all = todays(S.items, 30), n = Math.min(PER_DAY, all.length);
+    m.innerHTML = ""; m.classList.add("nd-list");
+    for (var i = 0; i < n; i++) m.appendChild(row(all[i], i));
+    var side = m.closest(".nd-split") && m.closest(".nd-split").querySelector(".nd-side");
+    if (!side || window.innerWidth < 992) return;
+    var more = m.parentElement.querySelector(".nd-more"), extra = more ? more.offsetHeight + 22 : 0;
+    while (n < all.length && m.getBoundingClientRect().bottom + extra < side.getBoundingClientRect().bottom - 40) { m.appendChild(row(all[n], n)); n++; }
   }
 
   // ---------------------------------------------------------------- categories
@@ -282,7 +295,7 @@
     document.querySelectorAll("[data-nd-num]").forEach(function (el) { var k = el.getAttribute("data-nd-num"); if (k in nums) el.textContent = fmt(nums[k]); });
 
     document.querySelectorAll('[data-nd="cats"]').forEach(paintCats);
-    document.querySelectorAll('[data-nd="today"]').forEach(function (m) { m.innerHTML = ""; m.classList.add("nd-list"); todays(S.items).forEach(function (r, i) { m.appendChild(row(r, i)); }); });
+    document.querySelectorAll('[data-nd="today"]').forEach(paintToday);
     document.querySelectorAll('[data-nd="clock"]').forEach(paintClock);
     document.querySelectorAll('[data-nd="topcats"]').forEach(function (m) { m.innerHTML = ""; m.classList.add("nd-topcats"); cats().slice(0, 6).forEach(function (c) { m.appendChild(h("button", { type: "button", onclick: function () { setCat(c.k, true); } }, [h("span", { text: c.k }), h("small", { text: fmt(c.n) + " members" })])); }); });
     document.querySelectorAll('[data-nd="featured"]').forEach(function (m) {
@@ -295,7 +308,8 @@
     paintDir();
     if (qp("q") || qp("cat") || qp("page")) setTimeout(function () { scrollTo(document.getElementById("nd-directory")); }, 300);
     // cn.js loads later than this script on some visits: add the Map buttons once it is ready
-    if (!(window.CN && CN.pick)) document.addEventListener("cn:ready", function () { document.querySelectorAll('[data-nd="today"]').forEach(function (m) { m.innerHTML = ""; todays(S.items).forEach(function (r, i) { m.appendChild(row(r, i)); }); }); }, { once: true });
+    if (!(window.CN && CN.pick)) document.addEventListener("cn:ready", function () { document.querySelectorAll('[data-nd="today"]').forEach(paintToday); }, { once: true });
+    var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { document.querySelectorAll('[data-nd="today"]').forEach(paintToday); }, 250); });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();
