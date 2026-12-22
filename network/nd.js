@@ -118,7 +118,9 @@
     box.appendChild(img);
     return box;
   }
-  function blurb(r) { return r.summary || ((/^[aeiou]/i.test(r.industry) ? "An " : "A ") + r.industry.toLowerCase() + " member of the Colaeb Network" + (r.place ? ", based in " + r.place : "") + "."); }
+  var KIND = { "Startup Ecosystem": "Startup ecosystem organization", "Nonprofit & Community": "Nonprofit and community organization", "Education": "Education organization", "Arts, Culture & Events": "Arts, culture and events business", "Technology": "Technology company", "Healthcare & Wellness": "Healthcare and wellness company", "Finance & Real Estate": "Finance and real estate firm", "Professional Services": "Professional services firm", "Marketing & Media": "Marketing and media company" };
+  // No CMS summary: describe the business itself (what it is, where it is), not its Colaeb membership.
+  function blurb(r) { if (r.summary) return r.summary; var k = KIND[r.industry] || (r.industry.replace(/&/g, "and") + " business"); return k.charAt(0).toUpperCase() + k.slice(1) + (r.place ? " based in " + r.place : "") + "."; }
   function verBadge() { return h("span", { class: "nd-badge is-ver", title: "Colaeb Verified: our team has spoken with this member directly", html: ICON.check + "Verified" }); }
   function featBadge() { return h("span", { class: "nd-badge is-feat", text: "★ Featured" }); }
   function introHref(r) { return "mailto:" + INTRO + "?subject=" + encodeURIComponent("Intro request: " + r.name) + "&body=" + encodeURIComponent("Hi Colaeb team,\n\nI found " + r.name + " in the Colaeb Network (colaeb.com" + r.url + ") and would like an introduction.\n\nMy name:\nCompany:\nWhat I'd like to discuss:\n\nThanks,"); }
