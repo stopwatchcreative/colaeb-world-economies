@@ -9,8 +9,8 @@
   var $$ = function(s, r){ return [].slice.call((r || document).querySelectorAll(s)); };
   var skip = function(el){ return el.closest('.hp-hero-section,.co-stack,.co-rows,.cn-globe,.hp-imp-stats'); };
 
-  /* 1. Staggered reveal --------------------------------------------------- */
-  if (!reduce && 'IntersectionObserver' in window) {
+  /* 1. Staggered reveal: turned off 2026-12-22 at Manny's request (no scroll-in animations). */
+  if (false) {
     var io = new IntersectionObserver(function(es){
       es.forEach(function(e){
         if (!e.isIntersecting) return;
@@ -175,6 +175,7 @@
   /* 6. Taja quote lights up word by word as you scroll --------------------- */
   (function(){
     var q = document.querySelector('.hp-taja-ai-su-quote');
+    return; /* scroll-lit quote turned off 2026-12-22 with the reveals */
     if (!q || reduce || q.querySelector('.co-w')) return;
     var walk = function(n){
       [].slice.call(n.childNodes).forEach(function(c){
