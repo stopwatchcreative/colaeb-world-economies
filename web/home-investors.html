@@ -19,7 +19,7 @@
 .hpi-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .hpi-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--g);color:#13241A;font:700 16px "Source Sans 3",sans-serif;text-decoration:none;box-shadow:0 8px 22px rgba(46,204,113,.3)}
 .hpi-btn:hover{filter:brightness(95%)}
-.hpi-ghost{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:12px;border:1.5px solid #C9CFC4;color:var(--ink);font:700 16px "Source Sans 3",sans-serif;text-decoration:none}
+.hpi-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border-radius:12px;border:1.5px solid #C9CFC4;color:var(--ink);font:700 16px "Source Sans 3",sans-serif;text-decoration:none}
 .hpi-ghost:hover{background:#E9ECE6}
 .hpi-grants{margin:18px 0 0;font-size:15px;color:var(--mut)}
 .hpi-grants a{color:var(--gd);font-weight:700}
@@ -39,7 +39,7 @@
 .hpi-match strong{display:block;font-size:16px;line-height:1.3}
 @keyframes hpiF{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @media (max-width:991px){.hpi{padding:72px 20px}.hpi-in{grid-template-columns:1fr;gap:40px}.hpi-match{right:12px;top:auto;bottom:118px}}
-@media (max-width:560px){.hpi-form{flex-direction:column}.hpi-form button{width:100%}.hpi-stat b{font-size:22px}.hpi-stat{padding:12px}.hpi-match{display:none}.hpi-row a{flex:1 1 100%}}
+@media (max-width:560px){.hpi-form{flex-direction:column}.hpi-form button{width:100%}.hpi-card{padding:20px 16px 16px}.hpi-top{font-size:10px;letter-spacing:.08em}.hpi-stats{gap:8px}.hpi-stat b{font-size:19px}.hpi-stat{padding:10px}.hpi-stat span{font-size:13px}.hpi-match{display:none}.hpi-row a{flex:1 1 100%}}
 @media (prefers-reduced-motion:reduce){.hpi-live i,.hpi-match{animation:none}.hpi-chips a{transition:none}}
 </style>
 <section class="hpi" id="investors" aria-labelledby="hpi-title">
@@ -64,7 +64,7 @@
 </div>
 <a class="hpi-card" href="/investors" aria-label="Open the Colaeb Investor List map">
 <div class="hpi-top"><span>Investors on the map</span><span class="hpi-live"><i></i>Updated daily</span></div>
-<img class="hpi-map" src="https://cdn.jsdelivr.net/gh/stopwatchcreative/colaeb-world-economies@SHA/web/home-investors-map.webp" alt="World map of investors in the Colaeb Investor List" loading="lazy" width="1120" height="620">
+<img class="hpi-map" src="https://cdn.jsdelivr.net/gh/stopwatchcreative/colaeb-world-economies@5b4ec282b9c8962bd4822a003e445322791acffb/web/home-investors-map.webp" alt="World map of investors in the Colaeb Investor List" loading="lazy" width="1120" height="620">
 <div class="hpi-stats"><div class="hpi-stat"><b>15,000+</b><span>Investors</span></div><div class="hpi-stat"><b>140+</b><span>Countries</span></div><div class="hpi-stat"><b>$0</b><span>To search &amp; match</span></div></div>
 <div class="hpi-match"><small>Investor Match</small><strong>Your best-fit investors, ranked and emailed to you.</strong></div>
 </a>
