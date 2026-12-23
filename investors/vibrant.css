@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&display=swap');
+/* Colaeb Investor List: vibrant restyle matching the homepage (Sora, green + orange, glow, gradient borders).
+   Scoped to pages whose main has data-cn-root="investors". Loaded site-wide from the site footer code. */
+body:has([data-cn-root="investors"]) .cn-page,
+body:has([data-cn-root="investors"]) .cnf,
+body:has([data-cn-root="investors"]) .cnm,
+body:has([data-cn-root="investors"]) .cnx-lists,
+body:has([data-cn-root="investors"]) .cnc,
+body:has([data-cn-root="investors"]) .cpc{--cn-ink:#1F2A3C;--cn-slate:#3D4A5C;--cn-mute:#5A6577;--cn-line:#E3E6DF;--cn-paper:#F6F7F4;--cn-accent:#2ECC71;--cn-accent-ink:#1B6E3F;--cn-serif:Sora,system-ui,sans-serif;--cn-mono:Sora,system-ui,sans-serif}
+body:has([data-cn-root="investors"]){background:#F6F7F4}
+
+/* masthead */
+body:has([data-cn-root="investors"]) .cn-masthead{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(55% 70% at 0% 0%,#D7F3E2 0%,transparent 60%),radial-gradient(45% 60% at 100% 10%,#FFE6D3 0%,transparent 62%),#F6F7F4}
+body:has([data-cn-root="investors"]) .cn-masthead::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(31,42,60,.09) 1px,transparent 1.2px);background-size:24px 24px;-webkit-mask-image:radial-gradient(70% 70% at 50% 40%,#000,transparent);mask-image:radial-gradient(70% 70% at 50% 40%,#000,transparent)}
+body:has([data-cn-root="investors"]) .cn-masthead::after{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-180px;z-index:-1;border-radius:50%;background:#BDEFD1;filter:blur(90px);opacity:.55;animation:ivBlob 18s ease-in-out infinite alternate;pointer-events:none}
+@keyframes ivBlob{to{transform:translate(-200px,120px) scale(1.12)}}
+body:has([data-cn-root="investors"]) .cn-kicker,body:has([data-cn-root="investors"]) .cnm-kicker,body:has([data-cn-root="investors"]) .cnx-lists-kicker,body:has([data-cn-root="investors"]) .cnc-kicker,body:has([data-cn-root="investors"]) .cpc-k,body:has([data-cn-root="investors"]) .cn-promo-kicker{font-family:Sora,sans-serif!important;font-weight:600!important;letter-spacing:.1em!important;color:#1B6E3F!important}
+body:has([data-cn-root="investors"]) .cn-title,body:has([data-cn-root="investors"]) .cnm-title,body:has([data-cn-root="investors"]) .cn-section-title,body:has([data-cn-root="investors"]) .cnx-lists-title,body:has([data-cn-root="investors"]) .cnc-title,body:has([data-cn-root="investors"]) .cn-join-title{font-family:Sora,sans-serif!important;font-weight:700!important;letter-spacing:-.03em!important;color:#1F2A3C}
+body:has([data-cn-root="investors"]) .cn-title-accent{color:#1B6E3F!important;background:linear-gradient(90deg,#1B6E3F,#2ECC71 55%,#FF8A3D);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+body:has([data-cn-root="investors"]) .cn-dek{font-family:"Source Sans 3",sans-serif!important;color:#3D4A5C!important}
+
+/* buttons */
+body:has([data-cn-root="investors"]) .cn-hero-cta,body:has([data-cn-root="investors"]) .cn-btn,body:has([data-cn-root="investors"]) .cnm button[type=submit],body:has([data-cn-root="investors"]) .cnm .cnm-submit{background:#2ECC71!important;color:#13241A!important;border-color:#2ECC71!important;border-radius:12px!important;font-weight:700!important;box-shadow:0 8px 22px rgba(46,204,113,.3);transition:transform .2s,box-shadow .2s,filter .2s}
+body:has([data-cn-root="investors"]) .cn-hero-cta:hover,body:has([data-cn-root="investors"]) .cn-btn:hover,body:has([data-cn-root="investors"]) .cnm button[type=submit]:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(46,204,113,.4);filter:brightness(97%)}
+body:has([data-cn-root="investors"]) .cn-link{color:#1B6E3F!important}
+
+/* stat tiles */
+body:has([data-cn-root="investors"]) .cn-stat{position:relative;background:#fff!important;border:1px solid #E3E6DF!important;border-radius:16px!important;box-shadow:0 10px 26px rgba(31,42,60,.06);overflow:hidden}
+body:has([data-cn-root="investors"]) .cn-stat::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#2ECC71,#FF8A3D,#2ECC71);background-size:200% 100%;animation:ivBar 4s linear infinite}
+@keyframes ivBar{to{background-position:-200% 0}}
+body:has([data-cn-root="investors"]) .cn-stat-value{font-family:Sora,sans-serif!important;font-weight:700!important;color:#1B6E3F!important;letter-spacing:-.02em}
+body:has([data-cn-root="investors"]) .cn-stat:nth-child(2) .cn-stat-value{color:#E0701F!important}
+body:has([data-cn-root="investors"]) .cn-stat:nth-child(3) .cn-stat-value{color:#1F2A3C!important}
+
+/* invite bars (grants, add your firm) */
+body:has([data-cn-root="investors"]) .cn-invite{border-radius:16px!important;border:1px solid #BFE9CF!important;background:linear-gradient(90deg,#E7F7EE,#FFFFFF)!important}
+body:has([data-cn-root="investors"]) .cn-invite.is-grants,body:has([data-cn-root="investors"]) .cn-invite:has(.is-grants){background:linear-gradient(90deg,#E7F7EE,#F1FBF5)!important}
+body:has([data-cn-root="investors"]) .cn-invite:not(:has(.is-grants)){border-color:#FFD6B8!important;background:linear-gradient(90deg,#FFF1E6,#FFFFFF)!important}
+body:has([data-cn-root="investors"]) .cn-invite-btn{border-radius:10px!important;background:#1F2A3C!important;color:#fff!important;border-color:#1F2A3C!important}
+body:has([data-cn-root="investors"]) .cn-invite-btn.is-grants{background:#2ECC71!important;color:#13241A!important;border-color:#2ECC71!important}
+
+/* Investor Match */
+body:has([data-cn-root="investors"]) .cnm{position:relative;overflow:hidden;isolation:isolate}
+body:has([data-cn-root="investors"]) .cnm::before{content:"";position:absolute;width:560px;height:560px;left:-200px;bottom:-240px;z-index:-1;border-radius:50%;background:#FFE1CC;filter:blur(90px);opacity:.55;pointer-events:none}
+body:has([data-cn-root="investors"]) .cnm-form-wrap{position:relative;border-radius:20px!important;border:1px solid #E3E6DF!important;background:#fff!important;box-shadow:0 24px 50px rgba(31,42,60,.10)!important;isolation:isolate}
+@property --iva{syntax:'<angle>';inherits:false;initial-value:0deg}
+body:has([data-cn-root="investors"]) .cnm-form-wrap::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--iva),transparent 0 62%,#2ECC71 76%,#FF8A3D 86%,transparent 96%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:ivSpin 7s linear infinite;pointer-events:none}
+@keyframes ivSpin{to{--iva:360deg}}
+body:has([data-cn-root="investors"]) .cnm input,body:has([data-cn-root="investors"]) .cnm select{border-radius:10px!important}
+body:has([data-cn-root="investors"]) .cnm input:focus,body:has([data-cn-root="investors"]) .cnm select:focus{border-color:#2ECC71!important;box-shadow:0 0 0 3px rgba(46,204,113,.18)!important;outline:0}
+
+/* plan CTA */
+body:has([data-cn-root="investors"]) .cpc{border-radius:22px!important;background:radial-gradient(70% 120% at 100% 0%,rgba(255,138,61,.35),transparent 60%),radial-gradient(60% 120% at 0% 100%,rgba(46,204,113,.3),transparent 60%),#1F2A3C!important}
+body:has([data-cn-root="investors"]) .cpc-t{font-family:Sora,sans-serif!important}
+body:has([data-cn-root="investors"]) .cpc-p{background:#2ECC71!important;color:#13241A!important;border-color:#2ECC71!important;border-radius:12px!important}
+
+/* globe band */
+body:has([data-cn-root="investors"]) .cn-hero{background:radial-gradient(60% 80% at 20% 0%,rgba(46,204,113,.18),transparent 60%),radial-gradient(50% 70% at 90% 100%,rgba(255,138,61,.16),transparent 60%)}
+body:has([data-cn-root="investors"]) .cn-pin,body:has([data-cn-root="investors"]) .cn-pin-dot,body:has([data-cn-root="investors"]) .cn-key-pin{background-color:#FF8A3D}
+
+/* chips + search */
+body:has([data-cn-root="investors"]) .cn-chip{border-radius:999px!important;transition:border-color .2s,transform .2s,background .2s}
+body:has([data-cn-root="investors"]) .cn-chip:hover{border-color:#2ECC71!important;transform:translateY(-1px)}
+body:has([data-cn-root="investors"]) .cn-chip[aria-pressed="true"],body:has([data-cn-root="investors"]) .cn-chip.is-on,body:has([data-cn-root="investors"]) .cn-chip.is-active{background:#1F2A3C!important;color:#fff!important;border-color:#1F2A3C!important}
+body:has([data-cn-root="investors"]) .cn-chip-n{font-family:Sora,sans-serif!important;color:#1B6E3F!important}
+body:has([data-cn-root="investors"]) .cn-search input,body:has([data-cn-root="investors"]) input[type=search]{border-radius:14px!important}
+body:has([data-cn-root="investors"]) .cn-search input:focus,body:has([data-cn-root="investors"]) input[type=search]:focus{border-color:#2ECC71!important;box-shadow:0 0 0 3px rgba(46,204,113,.18)!important}
+
+/* new this week */
+body:has([data-cn-root="investors"]) .cnx-new{background:linear-gradient(90deg,#E7F7EE,#FFF3EA)!important;border-color:#CDEBD9!important}
+body:has([data-cn-root="investors"]) .cnx-new-head b{color:#1B6E3F!important}
+body:has([data-cn-root="investors"]) .cnx-new li a{border-radius:999px!important;transition:border-color .2s,transform .2s}
+body:has([data-cn-root="investors"]) .cnx-new li a:hover{border-color:#2ECC71!important;transform:translateY(-2px)}
+
+/* investor cards */
+body:has([data-cn-root="investors"]) .cn-card{position:relative;border-radius:18px!important;border:1px solid #E3E6DF!important;background:#fff!important;box-shadow:0 6px 18px rgba(31,42,60,.05);transition:transform .25s,box-shadow .25s,border-color .25s;overflow:hidden}
+body:has([data-cn-root="investors"]) .cn-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#2ECC71,#FF8A3D);opacity:0;transition:opacity .25s}
+body:has([data-cn-root="investors"]) .cn-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(31,42,60,.12);border-color:#CDEBD9!important}
+body:has([data-cn-root="investors"]) .cn-card:hover::before{opacity:1}
+body:has([data-cn-root="investors"]) .cn-card-name{font-family:Sora,sans-serif!important;font-weight:700!important;letter-spacing:-.01em}
+body:has([data-cn-root="investors"]) .cn-mark{border-radius:12px!important;background:linear-gradient(135deg,#1F2A3C,#2A3A55)!important;color:#7BE3A6!important;font-family:Sora,sans-serif!important}
+body:has([data-cn-root="investors"]) .cn-count{font-family:Sora,sans-serif!important;color:#5A6577!important}
+
+/* promo, FAQ, lists, closing CTA */
+body:has([data-cn-root="investors"]) .cn-promo{border-radius:22px!important;overflow:hidden}
+body:has([data-cn-root="investors"]) .cn-promo-cta{background:#FF8A3D!important;color:#13241A!important;border-color:#FF8A3D!important;border-radius:12px!important}
+body:has([data-cn-root="investors"]) .cnf{background:#fff}
+body:has([data-cn-root="investors"]) .cnf-item{border-radius:14px;transition:background .2s}
+body:has([data-cn-root="investors"]) .cnf-item[open]{background:#F1FBF5}
+body:has([data-cn-root="investors"]) .cnf-q{font-family:Sora,sans-serif!important;font-weight:600!important}
+body:has([data-cn-root="investors"]) .cnx-lists{background:linear-gradient(180deg,#F6F7F4,#EEF8F2)}
+body:has([data-cn-root="investors"]) .cnx-lists a{transition:transform .2s,border-color .2s,box-shadow .2s}
+body:has([data-cn-root="investors"]) .cnx-lists a:hover{transform:translateY(-2px);border-color:#2ECC71!important;box-shadow:0 10px 22px rgba(31,42,60,.08)}
+body:has([data-cn-root="investors"]) .cnc{position:relative;overflow:hidden;background:radial-gradient(60% 90% at 0% 0%,rgba(46,204,113,.28),transparent 60%),radial-gradient(50% 80% at 100% 100%,rgba(255,138,61,.24),transparent 60%),#1F2A3C!important;color:#fff}
+body:has([data-cn-root="investors"]) .cnc-title{color:#fff!important}
+body:has([data-cn-root="investors"]) .cnc-kicker{color:#7BE3A6!important}
+body:has([data-cn-root="investors"]) .cnc-stat-value{font-family:Sora,sans-serif!important;color:#7BE3A6!important}
+body:has([data-cn-root="investors"]) .cn-credits{border-top-color:#E3E6DF}
+
+@media (prefers-reduced-motion:reduce){body:has([data-cn-root="investors"]) .cn-masthead::after,body:has([data-cn-root="investors"]) .cn-stat::before,body:has([data-cn-root="investors"]) .cnm-form-wrap::after{animation:none}body:has([data-cn-root="investors"]) .cn-card:hover{transform:none}}
