@@ -239,3 +239,5 @@
 .nd-cta{padding:32px 24px;margin:56px 0 72px}
 }
 @media (prefers-reduced-motion:reduce){.nd *{transition:none!important;animation:none!important}}
+
+.nd-sp{display:inline-block;align-self:flex-start;margin:0 0 6px;padding:3px 8px;border-radius:6px;border:1px solid #1B6E3F;color:#1B6E3F;background:#F0FBF4;font:700 10.5px/1.2 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase}

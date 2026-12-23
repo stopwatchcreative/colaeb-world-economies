@@ -125,6 +125,8 @@
   function blurb(r) { if (r.summary) return r.summary; var k = KIND[r.industry] || (r.industry.replace(/&/g, "and") + " business"); return k.charAt(0).toUpperCase() + k.slice(1) + (r.place ? " based in " + r.place : "") + "."; }
   function verBadge() { return h("span", { class: "nd-badge is-ver", title: "Colaeb Verified: our team has spoken with this member directly", html: ICON.check + "Verified" }); }
   function featBadge() { return h("span", { class: "nd-badge is-feat", text: "★ Featured" }); }
+  // Paying members are ranked first; their placement is paid, so it is labeled (FTC-style disclosure).
+  function spotTag() { return h("span", { class: "nd-sp", title: "Paid Colaeb member: priority placement is part of their membership", text: "Member Spotlight" }); }
   function introHref(r) { return "mailto:" + INTRO + "?subject=" + encodeURIComponent("Intro request: " + r.name) + "&body=" + encodeURIComponent("Hi Colaeb team,\n\nI found " + r.name + " in the Colaeb Network (colaeb.com" + r.url + ") and would like an introduction.\n\nMy name:\nCompany:\nWhat I'd like to discuss:\n\nThanks,"); }
   function ext(r) { return h("a", { class: "nd-ext", href: r.website, target: "_blank", rel: "noopener", title: "Visit " + (r.host || "website"), "aria-label": "Visit " + r.name + " website", html: ICON.ext }); }
 
@@ -139,6 +141,7 @@
     [r.city || r.country, r.city && r.country !== "United States" ? r.country : null].filter(Boolean).forEach(function (c) { chips.appendChild(h("span", { class: "nd-chip", text: c })); });
     return h("article", { class: "nd-card" + (r.featured ? " is-feat" : "") }, [cover,
       h("div", { class: "nd-body" }, [
+        r.paying ? spotTag() : null,
         h("h3", { class: "nd-name" }, [h("a", { href: r.url, text: r.name }), ext(r)]),
         h("p", { class: "nd-sum", text: blurb(r) }),
         h("button", { class: "nd-tagline", type: "button", title: "Show all " + r.industry, text: r.industry, onclick: function () { setCat(r.industry, true); } }),
