@@ -28,6 +28,13 @@
   "why": "Duplicate of 500 Startups (500.co); LinkedIn-only copy"
  },
  {
+  "n": "9Unicorns Accelerator Fund",
+  "w": "https://9unicorns.in",
+  "t": "Accelerator",
+  "k": "India",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Growth)"
+ },
+ {
   "n": "A&T Capital",
   "w": "https://a-tcapital.com",
   "t": "Venture capital",
@@ -40,6 +47,13 @@
   "t": "Venture capital",
   "k": "United Kingdom",
   "why": "website points to a report page"
+ },
+ {
+  "n": "Accelerate Okanagan",
+  "w": "https://accelerateokanagan.com",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Growth)"
  },
  {
   "n": "Accelerate Skelleftea",
@@ -63,11 +77,39 @@
   "why": "website belongs to a different firm (Alliron)"
  },
  {
+  "n": "Africa’s Business Heroes",
+  "w": "https://africabusinessheroes.org",
+  "t": "Accelerator",
+  "k": "Rwanda",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
   "n": "AgileGTM",
   "w": "https://agilegtm.vc",
   "t": "Venture capital",
   "k": "Portugal",
   "why": "Firm wound down at the end of 2025 (its site, checked 2026-11-17)"
+ },
+ {
+  "n": "Agora Partnerships / Agora 2030",
+  "w": "https://agora2030.org",
+  "t": "Accelerator",
+  "k": "Nicaragua",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "AInBC",
+  "w": "https://ainbc.ai",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth, Late stage)"
+ },
+ {
+  "n": "Alacrity Canada",
+  "w": "https://alacritycanada.com",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Growth)"
  },
  {
   "n": "Aloft VC",
@@ -77,11 +119,67 @@
   "why": "website belongs to a different firm (Anathem Ventures)"
  },
  {
+  "n": "Altaclub VC",
+  "w": "https://altaclub.vc",
+  "t": "Angel network",
+  "k": "Austria",
+  "why": "unlikely stage for an angel network (Seed, Series A, Series B)"
+ },
+ {
+  "n": "Amazon Alexa Fund",
+  "w": "https://amazon.com",
+  "t": "Accelerator",
+  "k": "China",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
   "n": "Axilor Ventures",
   "w": "https://axilor.com",
   "t": "Accelerator",
   "k": "India",
   "why": "unlikely stage for an accelerator (Seed, Series A, Series B)"
+ },
+ {
+  "n": "Blast.Club",
+  "w": "https://blast.club",
+  "t": "Angel network",
+  "k": "France",
+  "why": "unlikely stage for an angel network (Seed, Series A, Series B, Growth, Late stage)"
+ },
+ {
+  "n": "Bloom Innova",
+  "w": "https://bloominnova.com",
+  "t": "Accelerator",
+  "k": "Panama",
+  "why": "unlikely stage for an accelerator (Growth)"
+ },
+ {
+  "n": "Brinc",
+  "w": "https://brinc.io",
+  "t": "Accelerator",
+  "k": "Hong Kong",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B)"
+ },
+ {
+  "n": "Business Angels FrankfurtRheinMain",
+  "w": "https://ba-frm.de",
+  "t": "Angel network",
+  "k": "Germany",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Series B)"
+ },
+ {
+  "n": "Caesar Business Angels",
+  "w": "https://caesarangels.com",
+  "t": "Angel network",
+  "k": "Germany",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Series B)"
+ },
+ {
+  "n": "Canopy Group",
+  "w": "https://canopy.com",
+  "t": "Accelerator",
+  "k": "United States",
+  "why": "unlikely stage for an accelerator (Series B, Series C, Growth, Late stage)"
  },
  {
   "n": "Capdecisif",
@@ -91,11 +189,81 @@
   "why": "firm renamed (Capdecisif is now Karista)"
  },
  {
+  "n": "CAS Star",
+  "w": "https://casstar.com.cn",
+  "t": "Accelerator",
+  "k": "China",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Cascador",
+  "w": "https://cascador.org",
+  "t": "Accelerator",
+  "k": "Nigeria",
+  "why": "unlikely stage for an accelerator (Growth)"
+ },
+ {
+  "n": "Chalhoub Group",
+  "w": "https://chalhoubgroup.com",
+  "t": "Accelerator",
+  "k": "United Arab Emirates",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Growth)"
+ },
+ {
+  "n": "Changer Club",
+  "w": "https://clubchanger.com",
+  "t": "Angel network",
+  "k": "Switzerland",
+  "why": "unlikely stage for an angel network (Late stage)"
+ },
+ {
+  "n": "City of Toronto",
+  "w": "https://toronto.ca",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth, Late stage)"
+ },
+ {
+  "n": "CityPark Investments",
+  "w": "https://cityparkinvestments.com",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Growth)"
+ },
+ {
   "n": "Climate Endowment Group",
   "w": "https://wermutham.com",
   "t": "Venture capital",
   "k": "United Kingdom",
   "why": "website belongs to a different firm (Wermuth Asset Management)"
+ },
+ {
+  "n": "Cycle Momentum",
+  "w": "https://cyclemomentum.com",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth, Late stage)"
+ },
+ {
+  "n": "Danube Angels",
+  "w": "https://danubeangels.com",
+  "t": "Angel network",
+  "k": "Austria",
+  "why": "unlikely stage for an angel network (Growth)"
+ },
+ {
+  "n": "Day One Syndicate",
+  "w": "https://dayonealumni.com",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Series B, Series C, Growth, Late stage)"
+ },
+ {
+  "n": "Disney Accelerator",
+  "w": "https://disney.com",
+  "t": "Accelerator",
+  "k": "United States",
+  "why": "unlikely stage for an accelerator (Growth)"
  },
  {
   "n": "Drake Star",
@@ -119,6 +287,13 @@
   "why": "unlikely stage for an accelerator (Seed, Series B, Growth)"
  },
  {
+  "n": "EIT Digital Accelerator",
+  "w": "https://eitdigital.eu",
+  "t": "Accelerator",
+  "k": "Belgium",
+  "why": "unlikely stage for an accelerator (Series A, Series B, Growth)"
+ },
+ {
   "n": "Element Ventures",
   "w": "https://13bookscapital.com",
   "t": "Venture capital",
@@ -126,11 +301,25 @@
   "why": "website belongs to a different firm (13 Books Capital)"
  },
  {
+  "n": "Exel by Merak",
+  "w": "https://exelbymerak.com",
+  "t": "Accelerator",
+  "k": "Saudi Arabia",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Growth)"
+ },
+ {
   "n": "Expert Dojo",
   "w": "https://expertdojo.com",
   "t": "Accelerator",
   "k": "United States",
   "why": "unlikely stage for an accelerator (Series A, Growth)"
+ },
+ {
+  "n": "FalconX Ventures",
+  "w": "https://falconx.vc",
+  "t": "Accelerator",
+  "k": "United States",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Growth)"
  },
  {
   "n": "FIRSTPICK",
@@ -147,11 +336,32 @@
   "why": "unlikely stage for an angel network (Pre-seed, Seed, Series B)"
  },
  {
+  "n": "Flying Kiwi Angels",
+  "w": "https://fka.nz",
+  "t": "Angel network",
+  "k": "New Zealand",
+  "why": "unlikely stage for an angel network (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
   "n": "Founders Factory",
   "w": "https://foundersfactory.com",
   "t": "Accelerator",
   "k": "United Kingdom",
   "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B)"
+ },
+ {
+  "n": "French Partners",
+  "w": "https://frenchpartners.com",
+  "t": "Angel network",
+  "k": "France",
+  "why": "unlikely stage for an angel network (Growth)"
+ },
+ {
+  "n": "Fuse42",
+  "w": "https://fuse42.ca",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Series A, Series B, Series C, Growth)"
  },
  {
   "n": "Gaingels",
@@ -168,11 +378,60 @@
   "why": "unlikely stage for an angel network (Series B)"
  },
  {
+  "n": "Gaspar Global Ventures",
+  "w": "https://gasparglobal.com",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Seed, Series A, Series B)"
+ },
+ {
+  "n": "Gazprombank.Tech Accelerator",
+  "w": "https://gazprombank.ru",
+  "t": "Accelerator",
+  "k": "Russia",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Geotab Torque Labs",
+  "w": "https://geotab.com",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Growth)"
+ },
+ {
+  "n": "Google for Startups Accelerator Mexico",
+  "w": "https://google.com",
+  "t": "Accelerator",
+  "k": "United States",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C)"
+ },
+ {
+  "n": "Growth Capital Srl",
+  "w": "https://growthcapital.it",
+  "t": "Accelerator",
+  "k": "Italy",
+  "why": "unlikely stage for an accelerator (Series A, Series B)"
+ },
+ {
+  "n": "Haier HOPE / HCH innovation platform",
+  "w": "https://haier.com",
+  "t": "Accelerator",
+  "k": "China",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
   "n": "Hatch Blue",
   "w": "https://hatch.blue",
   "t": "Accelerator",
   "k": "Ireland",
   "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Growth)"
+ },
+ {
+  "n": "HealthTech Hub Africa",
+  "w": "https://thehealthtech.org",
+  "t": "Accelerator",
+  "k": "Rwanda",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
  },
  {
   "n": "Idinvest Growth Fund",
@@ -189,11 +448,102 @@
   "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Growth)"
  },
  {
+  "n": "Industrix / Gazprom Neft Tech Partners",
+  "w": "https://gazprom-neft.ru",
+  "t": "Accelerator",
+  "k": "Russia",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Innovate Calgary",
+  "w": "https://innovatecalgary.com",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Innovation Bay (Horizon)",
+  "w": "https://innovationbay.com",
+  "t": "Angel network",
+  "k": "Australia",
+  "why": "unlikely stage for an angel network (Seed, Growth)"
+ },
+ {
+  "n": "Innovation Island Technology Association",
+  "w": "https://innovationisland.ca",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth, Late stage)"
+ },
+ {
+  "n": "Innovation Village Uganda",
+  "w": "https://innovationvillage.co.ug",
+  "t": "Accelerator",
+  "k": "Uganda",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "InsurTech",
+  "w": "https://insurtechny.com",
+  "t": "Accelerator",
+  "k": "United States",
+  "why": "unlikely stage for an accelerator (Series A, Series B, Growth)"
+ },
+ {
+  "n": "Interactive Niagara Media Cluster o/a Innovate Niagara",
+  "w": "https://innovateniagara.com",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Growth)"
+ },
+ {
+  "n": "INVESTORO",
+  "w": "https://investoro.com",
+  "t": "Angel network",
+  "k": "Russia",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "ISM Arts & Culture Ltd",
+  "w": "https://ism-ac.com",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Growth)"
+ },
+ {
+  "n": "Japan Angels Investment Co. (NAIC)",
+  "w": "https://naic.co.jp",
+  "t": "Angel network",
+  "k": "Japan",
+  "why": "unlikely stage for an angel network (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Josephine Collective",
+  "w": "https://joinjosephine.com",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Series B)"
+ },
+ {
   "n": "Katie Shea",
   "w": "https://about.me/katieshea",
   "t": "Angel investor",
   "k": "United States",
   "why": "website is a third-party page (about.me)"
+ },
+ {
+  "n": "Koa Labs",
+  "w": "https://koalab.com",
+  "t": "Accelerator",
+  "k": "United Kingdom",
+  "why": "unlikely stage for an accelerator (Seed, Late stage)"
+ },
+ {
+  "n": "KSP, Inc.",
+  "w": "https://ksp.co.jp",
+  "t": "Accelerator",
+  "k": "Japan",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B)"
  },
  {
   "n": "LetsVenture",
@@ -203,11 +553,46 @@
   "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Series B, Growth)"
  },
  {
+  "n": "London & Scottish Investment Partners",
+  "w": "https://lsip.co.uk",
+  "t": "Angel network",
+  "k": "United Kingdom",
+  "why": "unlikely stage for an angel network (Growth)"
+ },
+ {
+  "n": "MAIN",
+  "w": "https://mainqc.com",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
   "n": "makesense SEED",
   "w": "https://france.makesense.org/entrepreneurs/se-faire-financer",
   "t": "Venture capital",
   "k": "France",
   "why": "website is a program page, not an investor"
+ },
+ {
+  "n": "Mastercard Start Path",
+  "w": "https://mastercard.com",
+  "t": "Accelerator",
+  "k": "United States",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "MedTech Actuator",
+  "w": "https://medtechactuator.com",
+  "t": "Accelerator",
+  "k": "Australia",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B)"
+ },
+ {
+  "n": "Metabridge",
+  "w": "https://metabridge.com",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Series A, Series B, Series C, Growth)"
  },
  {
   "n": "Midlands Engine Investment Fund (MEIF)",
@@ -217,11 +602,130 @@
   "why": "website is a third-party page (british-business-bank.co.uk)"
  },
  {
+  "n": "MNA Partners, LLC",
+  "w": "https://mna-partners.com",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Series B, Series C)"
+ },
+ {
+  "n": "MTS AI Accelerator",
+  "w": "https://mts.ai",
+  "t": "Accelerator",
+  "k": "Russia",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "MTS StartUp Hub Accelerator",
+  "w": "https://mts.ru",
+  "t": "Accelerator",
+  "k": "Russia",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Multiverse",
+  "w": "https://multiverse.vc",
+  "t": "Accelerator",
+  "k": "Guatemala",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "MyGrowthFund Venture Partners",
+  "w": "https://mygrowthfund.co",
+  "t": "Accelerator",
+  "k": "South Africa",
+  "why": "unlikely stage for an accelerator (Late stage)"
+ },
+ {
+  "n": "New Industry Lab / VTB",
+  "w": "https://vtb.ru",
+  "t": "Accelerator",
+  "k": "Russia",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Nexus Australia–China Startup Program",
+  "w": "https://acase.org.au",
+  "t": "Accelerator",
+  "k": "Australia",
+  "why": "unlikely stage for an accelerator (Series A, Growth, Late stage)"
+ },
+ {
+  "n": "Northwestern Ontario Innovation Centre",
+  "w": "https://nwoinnovation.ca",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth, Late stage)"
+ },
+ {
+  "n": "NSRCEL",
+  "w": "https://nsrcel.org",
+  "t": "Accelerator",
+  "k": "India",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Growth)"
+ },
+ {
+  "n": "Okeanos",
+  "w": "https://okeanos.vc",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Seed, Series A, Series B, Series C, Growth, Late stage)"
+ },
+ {
+  "n": "Palumni VC",
+  "w": "https://palumni.vc",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Seed, Series A, Series B)"
+ },
+ {
+  "n": "Plug and Play China",
+  "w": "https://plugandplaychina.com",
+  "t": "Accelerator",
+  "k": "China",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Power Angels",
+  "w": "https://power-angels.com",
+  "t": "Angel network",
+  "k": "Japan",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Growth, Late stage)"
+ },
+ {
   "n": "Pretiosum Ventures",
   "w": "https://pretiosum.vc/undefined",
   "t": "Venture capital",
   "k": "United Kingdom",
   "why": "website points to a news, legal or broken page"
+ },
+ {
+  "n": "Propeller",
+  "w": "https://gopropeller.org",
+  "t": "Accelerator",
+  "k": "United States",
+  "why": "unlikely stage for an accelerator (Seed, Growth)"
+ },
+ {
+  "n": "QAI Ventures",
+  "w": "https://qai-ventures.com",
+  "t": "Accelerator",
+  "k": "Switzerland",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Growth)"
+ },
+ {
+  "n": "Red Bear Ventures",
+  "w": "https://redbear.vc",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Series B, Series C, Growth, Late stage)"
+ },
+ {
+  "n": "River City Labs Accelerator",
+  "w": "https://acs.org.au",
+  "t": "Accelerator",
+  "k": "Australia",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Growth)"
  },
  {
   "n": "Rockstart",
@@ -245,6 +749,13 @@
   "why": "website points to a news, legal or broken page"
  },
  {
+  "n": "SFU VentureLabs",
+  "w": "https://venturelabs.ca",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Growth)"
+ },
+ {
   "n": "SHEIN Circularity Fund",
   "w": "https://sheingroup.com/our-impact/process/designing-circular-systems",
   "t": "Venture capital",
@@ -266,6 +777,27 @@
   "why": "unlikely stage for an accelerator (Pre-seed, Series B)"
  },
  {
+  "n": "Start2 Group",
+  "w": "https://start2.group",
+  "t": "Accelerator",
+  "k": "Germany",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Growth)"
+ },
+ {
+  "n": "StartupDrive (Gazprom Neft)",
+  "w": "https://startupdrive.ru",
+  "t": "Accelerator",
+  "k": "Russia",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Starve Ups",
+  "w": "https://starveups.com",
+  "t": "Accelerator",
+  "k": "United States",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B)"
+ },
+ {
   "n": "Surround Ventures",
   "w": "https://surround.vc/privacy",
   "t": "Venture capital",
@@ -278,6 +810,13 @@
   "t": "Accelerator",
   "k": "Germany",
   "why": "unlikely stage for an accelerator (Growth)"
+ },
+ {
+  "n": "Taiwan Global Angels",
+  "w": "https://taiwanglobalangels.com",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Growth)"
  },
  {
   "n": "Taronga Ventures",
@@ -294,6 +833,13 @@
   "why": "website points to a news, legal or broken page"
  },
  {
+  "n": "The Venture Center",
+  "w": "https://venturecenter.co",
+  "t": "Accelerator",
+  "k": "United States",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Growth)"
+ },
+ {
   "n": "TheVentureCity",
   "w": "https://theventure.city",
   "t": "Accelerator",
@@ -301,10 +847,66 @@
   "why": "unlikely stage for an accelerator (Series A, Series B)"
  },
  {
+  "n": "Treefrog Accelerator",
+  "w": "https://treefrog.ca",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "Triangle Tweener",
+  "w": "https://tweenerfund.com",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Seed, Series A, Series B)"
+ },
+ {
+  "n": "Tribe Accelerator",
+  "w": "https://tribex.co",
+  "t": "Accelerator",
+  "k": "Singapore",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Growth)"
+ },
+ {
+  "n": "Tundra Angels",
+  "w": "https://tundraangels.com",
+  "t": "Angel network",
+  "k": "United States",
+  "why": "unlikely stage for an angel network (Pre-seed, Seed, Series A, Series B)"
+ },
+ {
   "n": "UniCredit evo Investment Partnership",
   "w": "https://unicreditgroup.eu/en/press-media/press-releases/2016/unicredit-spa-e-gruppo-anthemis-lanciano-unicredit-evo-investmen.html",
   "t": "Venture capital",
   "k": "Italy",
   "why": "website points to a news, legal or broken page"
+ },
+ {
+  "n": "VIATEC",
+  "w": "https://viatec.ca",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth, Late stage)"
+ },
+ {
+  "n": "X-HUB TOKYO Global Startup Accelerator",
+  "w": "https://tokyo.lg.jp",
+  "t": "Accelerator",
+  "k": "Japan",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "XNode",
+  "w": "https://xnode.com",
+  "t": "Accelerator",
+  "k": "China",
+  "why": "unlikely stage for an accelerator (Seed, Series A, Series B, Series C, Growth)"
+ },
+ {
+  "n": "YorkU (YSpace)",
+  "w": "https://yorku.ca",
+  "t": "Accelerator",
+  "k": "Canada",
+  "why": "unlikely stage for an accelerator (Pre-seed, Seed, Series A, Series B, Series C, Growth)"
  }
 ]

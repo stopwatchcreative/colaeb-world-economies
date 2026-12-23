@@ -40,6 +40,15 @@
 "t": "Agentcard Raises $8M Seed From Peak XV, Fin Capital and Y Combinator to Let AI Agents Shop With Your Card",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/aktoria-robotics-raises-6-million-seed-led-by-accel-for-robot-training-data": {
+"d": "2026-12-23",
+"m": {
+"h:accel.com": "led",
+"h:ycombinator.com": "led"
+},
+"t": "Aktoria Robotics Raises $6 Million Seed Led by Accel for Robot Training Data",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/alecto-20m-seed-insight-partners-ai-law-firm": {
 "d": "2026-11-19",
 "m": {
@@ -198,6 +207,15 @@
 "d": "2026-10-28",
 "m": {},
 "t": "Basalt Health Raises $20M Series A to Speed Post-Acute Admissions",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/baseten-raises-3b-series-g-30b-valuation-ai-inference": {
+"d": "2026-12-23",
+"m": {
+"h:altimeter.com": "led",
+"h:sparkcapital.com": "in"
+},
+"t": "Baseten Raises $3 Billion Series G at $30 Billion Valuation as AI Inference Demand Surges",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/battery-smart-series-c-rising-tide-venturesbattery-smart-raises-195m-series-c-at-a-430m-valuation-weeks-before-its-ipo-filing": {
@@ -1745,6 +1763,17 @@
 "t": "Ozlo Raises $22M Series B Led by Modi Ventures to Expand Sleepbuds",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/pangram-raises-50m-series-a-a16z-ai-content-detection": {
+"d": "2026-12-22",
+"m": {
+"h:a16z.com": "led",
+"h:accessventures.co": "led",
+"h:menlovc.com": "in",
+"h:scopvc.com": "in"
+},
+"t": "Pangram Raises $50 Million Series A Led by a16z to Detect AI-Generated Text, Images and Video",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/panthalassa-raises-250m-1-95b-valuation-wave-powered-ai-data-centers": {
 "d": "2026-12-20",
 "m": {
@@ -1811,6 +1840,15 @@
 "h:unconventional.vc": "led"
 },
 "t": "Potenix Raises About $4 Million to Scale AI Platform That Boosts Biomethane From Food Waste",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/pragma-raises-1-75-million-seed-decision-intelligence-brazil": {
+"d": "2026-12-23",
+"m": {
+"h:caravela.capital": "led",
+"h:magmapartners.com": "in"
+},
+"t": "Pragma Raises $1.75 Million Seed to Help Companies Make Better Decisions With AI",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/precision-neuroscience-raises-250m-series-d-for-its-brain-computer-interface": {
@@ -1910,6 +1948,16 @@
 "h:greycroft.com": "in"
 },
 "t": "Reflexivity Raises $52 Million Series C Led by LSEG for AI Investment Research",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/resolvd-raises-7m-seed-flare-capital-hospital-supply-chain-ai": {
+"d": "2026-12-22",
+"m": {
+"h:accessventures.co": "in",
+"h:flarecapital.com": "led",
+"h:rockhealth.com": "led"
+},
+"t": "Resolvd Raises $7 Million Seed Led by Flare Capital to Give Hospital Supply Chains an AI Workforce",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/revragai-raises-25-million-to-replace-bank-call-centers-with-ai-agents-and-its-coming-to-the-us": {
