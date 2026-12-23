@@ -68,7 +68,7 @@ h1 em{{font-style:italic;font-weight:500;color:#F37A23}}
 <div class="kick"><i></i>Colaeb · Founder resources</div>
 <h1>Find the investors <em>built for</em> your startup.</h1>
 <div class="sub">A free, searchable map of VCs, angels and accelerators.</div>
-<div class="stats"><div class="st"><b>3,400+</b><span>INVESTORS</span></div><div class="st"><b>69</b><span>COUNTRIES</span></div><div class="st"><b>Free</b><span>TO SEARCH</span></div></div>
+<div class="stats"><div class="st"><b>15,000+</b><span>INVESTORS</span></div><div class="st"><b>140+</b><span>COUNTRIES</span></div><div class="st"><b>Free</b><span>TO SEARCH</span></div></div>
 </div>
 <div class="url">colaeb.com<b>/investors</b></div>
 <div class="match"><span>INVESTOR MATCH</span>Get your best fits, free →</div>
