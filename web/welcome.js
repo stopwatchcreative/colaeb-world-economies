@@ -37,7 +37,9 @@
 
   /* ---------- welcome screen ---------- */
   function welcome(done) {
-    if (ls(KEY_SEEN)) return done();
+    // Phones: never cover the first screen. Desktop: wait until the visitor has had a few seconds.
+    if (ls(KEY_SEEN) || touch) return done();
+    if (!welcome.waited) { welcome.waited = 1; return setTimeout(function () { welcome(done); }, 6000); }
     var ov = document.createElement("div");
     ov.className = "cw-ov"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-labelledby", "cw-h");
     ov.innerHTML =
@@ -99,13 +101,15 @@
     var stop = 0;
     if (touch || reduce) {
       // Phones and reduced-motion: stand in the corner, speak once after a scroll or a few seconds.
-      g.classList.add("cg-dock", "cg-on");
+      g.classList.add("cg-dock");
       g.style.pointerEvents = "auto";
+      // Stay hidden until the visitor scrolls past the first screen, so the hero is clear.
+      function show() { if (scrollY > innerHeight) { g.classList.add("cg-on"); removeEventListener("scroll", show); } }
+      addEventListener("scroll", show, { passive: true });
       g.querySelector(".cg-body").onclick = function () { g.classList.contains("cg-talk") ? quiet() : talk(); };
       var spoke = 0;
-      function maybe() { if (!spoke && (scrollY > innerHeight * 0.6)) { spoke = 1; talk(); } }
+      function maybe() { if (!spoke && (scrollY > innerHeight * 2.5)) { spoke = 1; talk(); removeEventListener("scroll", maybe); } }
       addEventListener("scroll", maybe, { passive: true });
-      setTimeout(function () { if (!spoke) { spoke = 1; talk(); } }, 9000);
       return;
     }
 
@@ -139,7 +143,7 @@
       g.style.transform = "translate3d(" + x.toFixed(1) + "px," + y.toFixed(1) + "px,0)";
       requestAnimationFrame(loop);
     })();
-    setTimeout(function () { if (!talked) talk(); }, 4000);
+    setTimeout(function () { if (!talked) talk(); }, 15000);
   }
 
   function start() { welcome(guide); }
