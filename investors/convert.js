@@ -1,6 +1,7 @@
 /* Colaeb investor pages: turn people who like the free tool into plan members.
    The investor tools stay free. This adds three plan prompts built from what each plan includes:
-   1. "plan-ladder": a section after Investor Match comparing Connect, Growth and Launch (replaces the generic plan banner here).
+   1. On /investors: a "Find expert advice on Colaeb" button at the top, linking to colaeb.com/#plans (no banner, no plan section).
+      On the list pages: "plan-ladder", a section after Investor Match comparing Connect, Growth and Launch.
    2. "after-match": a next-step card inside the Investor Match result.
    3. "nudge": a small card shown once a week after a visitor has used the tool a few times
       (investor website clicks, list downloads, shares, 90 seconds on the page).
@@ -63,6 +64,7 @@
     ".cvn.on{transform:none}.cvn-x{position:absolute;top:8px;right:8px;width:36px;height:36px;border:0;background:transparent;color:#9FB0C4;font-size:22px;cursor:pointer}" +
     ".cvn-k{font:600 11px/1.2 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7BE3A6}.cvn-t{margin:6px 0 0;font-weight:700;font-size:18px;line-height:1.25;padding-right:20px}" +
     ".cvn-b{margin:8px 0 14px;font-size:14px;line-height:1.5;color:#C9D3E0}.cvn-a{display:flex;gap:8px;flex-wrap:wrap}.cvn a{background:#2ECC71;color:#0B1220}.cvn a.s{background:rgba(255,255,255,.1);color:#fff}" +
+    ".cn-hero-cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.cn-hero-cta.cvh{background:transparent!important;color:#1B6E3F!important;border:2px solid #2ECC71!important;box-shadow:none!important}.cn-hero-cta.cvh:hover{background:#2ECC71!important;color:#0B1220!important}" +
     "@media (max-width:860px){.cvl-g{grid-template-columns:1fr}.cvl{padding:0 16px}.cvl-in{padding:26px 20px}}" +
     "@media (max-width:520px){.cvn{right:16px;left:16px;bottom:16px;width:auto}}" +
     "@media (prefers-reduced-motion:reduce){.cvn{transition:none}}";
@@ -135,8 +137,21 @@
     else if (/download|csv|share/i.test(a.textContent || "")) bump(1);
   }, true);
 
+  // /investors: no banner or plan section; one button at the top next to "Find my investors".
+  var MAIN = /^\/investors\/?$/.test(location.pathname);
+  function heroBtn() {
+    if (document.querySelector(".cvh")) return true;
+    var row = document.querySelector(".cn-hero-cta-row");
+    if (!row) return false;
+    var a = document.createElement("a");
+    a.className = "cn-hero-cta cvh"; a.href = "https://colaeb.com/#plans"; a.setAttribute("data-plan", "plans");
+    a.textContent = "Find expert advice on Colaeb \u2192";
+    row.appendChild(a); wire(row, "hero-button"); view("hero-button");
+    return true;
+  }
   function start() {
-    ladder();
+    if (MAIN) { if (!heroBtn()) { var n = 0, t = setInterval(function () { if (heroBtn() || ++n > 60) clearInterval(t); }, 250); } }
+    else ladder();
     var queued = false;
     var mo = new MutationObserver(function () {
       if (queued) return; queued = true;
