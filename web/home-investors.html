@@ -1,0 +1,77 @@
+<style>
+.hpi{--ink:#1F2A3C;--g:#2ECC71;--gd:#1B6E3F;--o:#FF8A3D;--mut:#3D4A5C;background:#F6F7F4;padding:96px 24px;font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);position:relative;overflow:hidden}
+.hpi *{box-sizing:border-box}
+.hpi::before{content:"";position:absolute;width:560px;height:560px;left:-180px;top:-200px;border-radius:50%;background:#D7F3E2;filter:blur(90px);opacity:.6;pointer-events:none}
+.hpi-in{position:relative;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.hpi-eb{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;font:600 13px/1 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gd)}
+.hpi-eb i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px rgba(46,204,113,.2)}
+.hpi h2{margin:0 0 18px;font:700 clamp(34px,4.2vw,52px)/1.06 Sora,sans-serif;letter-spacing:-.03em;color:var(--ink)}
+.hpi h2 em{font-style:normal;color:var(--gd)}
+.hpi-lead{margin:0 0 26px;font-size:19px;line-height:1.6;color:var(--mut);max-width:560px}
+.hpi-form{display:flex;gap:8px;background:#fff;border:1.5px solid #DDE2D9;border-radius:14px;padding:6px;max-width:560px;box-shadow:0 10px 28px rgba(31,42,60,.07)}
+.hpi-form:focus-within{border-color:var(--g)}
+.hpi-form input{flex:1;min-width:0;border:0;outline:0;background:transparent;padding:0 12px;font:400 17px "Source Sans 3",sans-serif;color:var(--ink);height:48px}
+.hpi-form button{border:0;cursor:pointer;border-radius:10px;background:var(--ink);color:#fff;font:700 16px "Source Sans 3",sans-serif;padding:0 20px;height:48px;white-space:nowrap}
+.hpi-form button:hover{background:#2A3A55}
+.hpi-chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 28px;padding:0;list-style:none;max-width:580px}
+.hpi-chips a{display:inline-block;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid #E3E6DF;font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;transition:border-color .2s,color .2s,translate .2s}
+.hpi-chips a:hover{border-color:var(--g);color:var(--gd);translate:0 -2px}
+.hpi-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hpi-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--g);color:#13241A;font:700 16px "Source Sans 3",sans-serif;text-decoration:none;box-shadow:0 8px 22px rgba(46,204,113,.3)}
+.hpi-btn:hover{filter:brightness(95%)}
+.hpi-ghost{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:12px;border:1.5px solid #C9CFC4;color:var(--ink);font:700 16px "Source Sans 3",sans-serif;text-decoration:none}
+.hpi-ghost:hover{background:#E9ECE6}
+.hpi-grants{margin:18px 0 0;font-size:15px;color:var(--mut)}
+.hpi-grants a{color:var(--gd);font-weight:700}
+.hpi-card{position:relative;border-radius:22px;background:radial-gradient(120% 120% at 20% 0%,#2A3A55 0%,#1F2A3C 55%,#172030 100%);padding:28px 28px 24px;box-shadow:0 30px 60px rgba(31,42,60,.25);color:#fff;text-decoration:none;display:block}
+.hpi-map{display:block;width:100%;height:auto;aspect-ratio:1120/620;margin:6px 0 18px}
+.hpi-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hpi-stat{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);border-radius:14px;padding:14px 16px}
+.hpi-stat b{display:block;font:700 28px/1.1 Sora,sans-serif;letter-spacing:-.02em;color:#7BE3A6}
+.hpi-stat:nth-child(2) b{color:#FFB27A}
+.hpi-stat span{display:block;margin-top:4px;font-size:14px;color:#C9D6E3}
+.hpi-top{display:flex;justify-content:space-between;align-items:center;gap:12px;font:600 12px/1 Sora,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9FB2C6}
+.hpi-live{display:inline-flex;align-items:center;gap:7px;color:#7BE3A6}
+.hpi-live i{width:7px;height:7px;border-radius:50%;background:var(--g);animation:hpiP 2s ease-out infinite}
+@keyframes hpiP{0%{box-shadow:0 0 0 0 rgba(46,204,113,.6)}100%{box-shadow:0 0 0 9px rgba(46,204,113,0)}}
+.hpi-match{position:absolute;right:-14px;top:56%;background:#fff;color:var(--ink);border-radius:14px;padding:14px 16px;box-shadow:0 18px 40px rgba(31,42,60,.28);max-width:230px;animation:hpiF 6s ease-in-out infinite}
+.hpi-match small{display:block;font:600 11px/1 Sora,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gd);margin-bottom:6px}
+.hpi-match strong{display:block;font-size:16px;line-height:1.3}
+@keyframes hpiF{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (max-width:991px){.hpi{padding:72px 20px}.hpi-in{grid-template-columns:1fr;gap:40px}.hpi-match{right:12px;top:auto;bottom:118px}}
+@media (max-width:560px){.hpi-form{flex-direction:column}.hpi-form button{width:100%}.hpi-stat b{font-size:22px}.hpi-stat{padding:12px}.hpi-match{display:none}.hpi-row a{flex:1 1 100%}}
+@media (prefers-reduced-motion:reduce){.hpi-live i,.hpi-match{animation:none}.hpi-chips a{transition:none}}
+</style>
+<section class="hpi" id="investors" aria-labelledby="hpi-title">
+<div class="hpi-in">
+<div>
+<p class="hpi-eb"><i></i>Free for founders · Colaeb Investor List</p>
+<h2 id="hpi-title">Find the investors <em>built for</em> your startup.</h2>
+<p class="hpi-lead">Search 15,000+ venture capital firms, angel networks, family offices and accelerators in 140+ countries. Filter by stage, sector and city, or let Investor Match rank your best fits and email you the list. No account, no paywall.</p>
+<form class="hpi-form" action="/investors" method="get" role="search">
+<label for="hpi-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search investors</label>
+<input id="hpi-q" name="q" type="search" placeholder="Try “seed fintech” or “Chicago”" autocomplete="off">
+<button type="submit">Search investors</button>
+</form>
+<ul class="hpi-chips" aria-label="Popular investor lists">
+<li><a href="/pre-seed-investors">Pre-seed</a></li><li><a href="/seed-investors">Seed</a></li><li><a href="/series-a-investors">Series A</a></li><li><a href="/ai-investors">AI</a></li><li><a href="/fintech-investors">Fintech</a></li><li><a href="/healthcare-investors">Healthcare</a></li><li><a href="/climate-tech-investors">Climate tech</a></li><li><a href="/startup-accelerators">Accelerators</a></li><li><a href="/investors-in-new-york">New York</a></li><li><a href="/investors-in-london">London</a></li>
+</ul>
+<div class="hpi-row">
+<a class="hpi-btn" href="/investors#match">Get matched free →</a>
+<a class="hpi-ghost" href="/investors">Explore the investor map</a>
+</div>
+<p class="hpi-grants">Prefer non-dilutive funding? <a href="/grants">View grants available →</a></p>
+</div>
+<a class="hpi-card" href="/investors" aria-label="Open the Colaeb Investor List map">
+<div class="hpi-top"><span>Investors on the map</span><span class="hpi-live"><i></i>Updated daily</span></div>
+<img class="hpi-map" src="https://cdn.jsdelivr.net/gh/stopwatchcreative/colaeb-world-economies@SHA/web/home-investors-map.webp" alt="World map of investors in the Colaeb Investor List" loading="lazy" width="1120" height="620">
+<div class="hpi-stats"><div class="hpi-stat"><b>15,000+</b><span>Investors</span></div><div class="hpi-stat"><b>140+</b><span>Countries</span></div><div class="hpi-stat"><b>$0</b><span>To search &amp; match</span></div></div>
+<div class="hpi-match"><small>Investor Match</small><strong>Your best-fit investors, ranked and emailed to you.</strong></div>
+</a>
+</div>
+</section>
+<script>
+(function(){var s=document.getElementById('investors');if(!s)return;function t(n,p){try{if(window.gtag)gtag('event',n,p||{})}catch(e){}}
+s.querySelector('.hpi-form').addEventListener('submit',function(){t('home_investor_search',{placement:'home_investors'})});
+s.addEventListener('click',function(e){var a=e.target.closest('a');if(a)t('home_investors_click',{link:a.getAttribute('href')})});})();
+</script>
