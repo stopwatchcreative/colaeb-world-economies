@@ -1,7 +1,7 @@
 /* Colaeb investor pages: turn people who like the free tool into plan members.
    The investor tools stay free. This adds three plan prompts built from what each plan includes:
-   1. On /investors: a "Find expert advice on Colaeb" button at the top, linking to colaeb.com/#plans (no banner, no plan section).
-      On the list pages: "plan-ladder", a section after Investor Match comparing Connect, Growth and Launch.
+   1. "plan-ladder": a section after Investor Match comparing Connect, Growth and Launch (replaces the generic "Just raised?" banner).
+      On /investors, also a "Find expert advice on Colaeb" button at the top linking to colaeb.com/#plans.
    2. "after-match": a next-step card inside the Investor Match result.
    3. "nudge": a small card shown once a week after a visitor has used the tool a few times
       (investor website clicks, list downloads, shares, 90 seconds on the page).
@@ -137,7 +137,7 @@
     else if (/download|csv|share/i.test(a.textContent || "")) bump(1);
   }, true);
 
-  // /investors: no banner or plan section; one button at the top next to "Find my investors".
+  // /investors also gets a button at the top next to "Find my investors".
   var MAIN = /^\/investors\/?$/.test(location.pathname);
   function heroBtn() {
     if (document.querySelector(".cvh")) return true;
@@ -150,8 +150,8 @@
     return true;
   }
   function start() {
-    if (MAIN) { if (!heroBtn()) { var n = 0, t = setInterval(function () { if (heroBtn() || ++n > 60) clearInterval(t); }, 250); } }
-    else ladder();
+    if (MAIN && !heroBtn()) { var n = 0, t = setInterval(function () { if (heroBtn() || ++n > 60) clearInterval(t); }, 250); }
+    ladder();
     var queued = false;
     var mo = new MutationObserver(function () {
       if (queued) return; queued = true;
