@@ -23,3 +23,4 @@ RULE (Manny): only include investors with at least one contact: website, LinkedI
 - [x] json.txt upload: Hello Tomorrow sheet stub (header only); points to newer mapping https://airtable.com/appFxN1Q3h3pa9sy9/shrhgtNJtAxcOyr32 (airtable9)
 - [x] airtable9 Hello Tomorrow deep tech: 641 new with country ->src_hellotomorrow.txt (rows whose country didn't scrape were skipped)
 - [-] mapofthemoney.com: Singapore investor map graphic, no structured contacts; skipped
+- [x] Colaeb Investor Directory CSV (uploaded 2026-12-22, 20,733 rows) -> 12,134 added directly to both feeds (4,189 duplicates of existing map/CMS firms, 2,151 with no website/LinkedIn, 2,259 with no location skipped). No profile pages created. Sources/licence: Fundraising Fox Open Dataset (v2026-11), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; VC List (vclist.org); analysis of SEC Form ADV filings by Yantacaw Capital. Attribution required on the page.
