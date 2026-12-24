@@ -109,6 +109,8 @@
       .sort(function (a, b) { return b.score - a.score || (b.r.featured - a.r.featured) || a.r.name.localeCompare(b.r.name); });
   }
 
+  // Founders get at most their top 100 matches (on the page and by email). No list downloads.
+  var MAX = 100;
   function read(form) {
     var v = typeof form === "function" ? form : function (n) { var el = form.querySelector('[name="' + n + '"]'); return el ? String(el.value || "").trim() : ""; };
     var stage = norm(v("stage")).replace(/\s+/g, "-"); if (!/pre-seed|seed|series-a/.test(stage)) stage = "seed";
@@ -121,19 +123,8 @@
     };
   }
 
-  function csv(list) {
-    var rows = [["Rank", "Investor", "Type", "Location", "Website", "Why it matches"]];
-    list.forEach(function (m, i) { rows.push([i + 1, m.r.name, m.r.industry || "", m.r.place || [m.r.city, m.r.country].filter(Boolean).join(", "), m.r.website, (m.why || []).join("; ")]); });
-    return rows.map(function (r) { return r.map(function (c) { c = String(c == null ? "" : c); return /[",\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(","); }).join("\n");
-  }
   // Google Analytics (gtag is on every colaeb.com page). Company names only, never emails.
   function track(name, params) { try { if (window.gtag) window.gtag("event", name, params); } catch (e) {} }
-  function download(list, q) {
-    track("csv_download", { company: q.company || "", website: ((document.querySelector("#cnm-website") || {}).value || ""), match_count: list.length, stage: q.stageLabel || "", sector: q.sector || "" });
-    var blob = new Blob([csv(list)], { type: "text/csv" }), a = document.createElement("a");
-    a.href = URL.createObjectURL(blob); a.download = ((q.company || "my") + "-investor-matches.csv").replace(/[^\w.-]+/g, "-").toLowerCase();
-    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
-  }
   // Shareable link: the match inputs only (never the email, website or deck), so anyone opening it sees the same ranked list.
   var SHARE_KEYS = ["company", "stage", "sector", "location", "country", "raise"];
   function shareUrl(q) {
@@ -164,19 +155,23 @@
     out.innerHTML = "";
     var p = el("div", "cnm-result");
     var top = all.slice(0, 3).map(function (m) { return m.r.name; });
-    p.appendChild(el("p", "cnm-result-title", all.length ? all.length + " investors match " + (q.company || "your company") : "No strong matches yet"));
-    p.appendChild(el("p", "cnm-result-text", all.length
-      ? "Top matches: " + top.join(", ") + ". All " + all.length + " are highlighted on the globe." + (q.email ? " We'll also email your matches to " + q.email + "." : "")
+    var n = all.length, lbl = n >= MAX ? "Your top " + MAX + " investor matches" : n + " investors match " + (q.company || "your company");
+    p.appendChild(el("p", "cnm-result-title", n ? lbl : "No strong matches yet"));
+    p.appendChild(el("p", "cnm-result-text", n
+      ? "Top matches: " + top.join(", ") + ". All " + n + " are highlighted on the globe." + (q.email ? " We'll email your " + (n >= MAX ? "top " + MAX : n) + " matches to " + q.email + "." : "")
       : "Try a broader sector, or leave location as just your country."));
-    if (all.length) { var hint = el("p", "cnm-result-text cnm-result-hint", "\u2193 Your full list of " + all.length + " matches is below the map, ranked best match first."); hint.style.fontWeight = "700"; p.appendChild(hint); }
+    if (n) { var hint = el("p", "cnm-result-text cnm-result-hint", "\u2193 Your list of " + n + " matches is below the map, ranked best match first."); hint.style.fontWeight = "700"; p.appendChild(hint); }
+    if (n) {
+      var j = el("p", "cnm-result-text");
+      j.innerHTML = 'Want expert eyes on your deck and promotion to 30,000+ professionals? <a href="https://colaeb.com/#plans" style="font-weight:700">Join Colaeb \u2192</a>';
+      j.querySelector("a").onclick = function () { track("match_join_click", { placement: "match_result" }); };
+      p.appendChild(j);
+    }
     if (all.length) {
       var row = el("div", "cnm-actions");
       var b = el("button", "cnm-btn", "See my matches"); b.type = "button";
       b.onclick = function () { var g = document.querySelector('[data-cn="directory"]') || document.querySelector('[data-cn="globe"]'); if (g) g.scrollIntoView({ behavior: "smooth", block: "start" }); };
       row.appendChild(b);
-      var dl = el("button", "cnm-btn cnm-btn-ghost", "Download list (CSV)"); dl.type = "button";
-      dl.onclick = function () { download(all, q); };
-      row.appendChild(dl);
       var sh = el("button", "cnm-btn cnm-btn-ghost", "Share my matches"); sh.type = "button";
       sh.onclick = function () { share(q, all.length, sh); };
       row.appendChild(sh);
@@ -188,14 +183,15 @@
     out.appendChild(p);
   }
   // Hidden fields so the Webflow submission (and the follow-up email automation) carries the matches.
-  var EMAIL_TOP = 25;
+  var EMAIL_TOP = MAX;
   // Plan pitch carried into the matches email right after the list: founders who just raised are the best plan buyers.
-  var RAISED_HTML = '<div style="margin:24px 0;padding:20px 22px;border-radius:12px;background:#0B1220;color:#ffffff">' +
-    '<p style="margin:0 0 6px;font:600 12px/1.2 monospace;letter-spacing:.12em;text-transform:uppercase;color:#F7A86B">Just raised?</p>' +
-    '<p style="margin:0;font-size:22px;line-height:1.25;font-weight:700;color:#ffffff">Now reach customers.</p>' +
-    '<p style="margin:8px 0 14px;font-size:15px;line-height:1.5;color:#C9D3E0">Founders who just closed a round use Colaeb to turn capital into revenue: promotion to 30,000+ professionals and businesses, warm introductions to buyers and partners, and advertising across a 50K+ social audience.</p>' +
-    '<a href="https://colaeb.com/#plans" style="display:inline-block;padding:12px 18px;border-radius:8px;background:#F37A23;color:#0B1220;font-weight:700;text-decoration:none">See plans</a>' +
-    ' &nbsp;<a href="https://colaeb.com/advertise" style="color:#F7A86B;font-weight:700">Advertise to the network</a></div>';
+  // Join prompt carried into the matches email right after the list.
+  var JOIN_HTML = '<div style="margin:24px 0;padding:20px 22px;border-radius:12px;background:#1F2A3C;color:#ffffff">' +
+    '<p style="margin:0 0 6px;font:600 12px/1.2 monospace;letter-spacing:.12em;text-transform:uppercase;color:#7BE3A6">Collaborate and Elevate</p>' +
+    '<p style="margin:0;font-size:22px;line-height:1.25;font-weight:700;color:#ffffff">Ready to make these matches count? Join Colaeb.</p>' +
+    '<p style="margin:8px 0 14px;font-size:15px;line-height:1.5;color:#C9D3E0">Members get expert feedback on their deck and data room, promotion to a network of 30,000+ professionals and 27,000+ followers, and introductions to buyers and partners. Plans start at $4.95 a month.</p>' +
+    '<a href="https://colaeb.com/#plans" style="display:inline-block;padding:12px 18px;border-radius:8px;background:#2ECC71;color:#13241A;font-weight:700;text-decoration:none">Join Colaeb</a>' +
+    ' &nbsp;<a href="https://calendly.com/colaeb" style="color:#7BE3A6;font-weight:700">Book a call</a></div>';
   function hidden(form, name, label) {
     var f = form.querySelector('[name="' + name + '"]');
     if (!f) { f = document.createElement("textarea"); f.name = name; f.setAttribute("data-name", label); f.style.display = "none"; f.setAttribute("aria-hidden", "true"); f.tabIndex = -1; form.appendChild(f); }
@@ -203,15 +199,15 @@
   }
   function fill(form) {
     if (!window.CN) return null;
-    var q = read(form), all = rank(q);
+    var q = read(form), all = rank(q).slice(0, MAX);
     hidden(form, "match_count", "match_count").value = String(all.length);
     hidden(form, "matches", "matches").value = all.slice(0, EMAIL_TOP).map(function (m, i) {
-      return (i + 1) + ". " + m.r.name + " (" + [m.r.industry, m.r.place || m.r.country].filter(Boolean).join(", ") + ") " + m.r.website + (m.why && m.why.length ? " | " + m.why.join(", ") : "");
+      return (i + 1) + ". " + m.r.name + " (" + [m.r.industry, m.r.place || m.r.country].filter(Boolean).join(", ") + ") " + m.r.website + (i < 25 && m.why && m.why.length ? " | " + m.why.join(", ") : "");
     }).join("\n");
-    hidden(form, "matches_html", "matches_html").value = "<ol>" + all.slice(0, EMAIL_TOP).map(function (m) {
+    hidden(form, "matches_html", "matches_html").value = "<ol>" + all.slice(0, EMAIL_TOP).map(function (m, i) {
       var esc = function (t) { return String(t || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-      return '<li><a href="' + esc(m.r.website) + '">' + esc(m.r.name) + "</a> &middot; " + esc([m.r.industry, m.r.place || m.r.country].filter(Boolean).join(", ")) + (m.why && m.why.length ? "<br><small>" + esc(m.why.join(" · ")) + "</small>" : "") + "</li>";
-    }).join("") + "</ol>" + RAISED_HTML;
+      return '<li><a href="' + esc(m.r.website) + '">' + esc(m.r.name) + "</a> &middot; " + esc([m.r.industry, m.r.place || m.r.country].filter(Boolean).join(", ")) + (i < 25 && m.why && m.why.length ? "<br><small>" + esc(m.why.join(" · ")) + "</small>" : "") + "</li>";
+    }).join("") + "</ol>" + JOIN_HTML;
     return { q: q, all: all };
   }
 
@@ -237,7 +233,7 @@
         var shown = false;
         var showShared = function () {
           if (shown) return; shown = true;
-          var all = rank(sq);
+          var all = rank(sq).slice(0, MAX);
           window.CN.setMatches(all, sq.company);
           var out = document.querySelector("[data-cn-match-out]") || (form.parentNode && form.parentNode.querySelector(".w-form-done"));
           if (!out) return;
