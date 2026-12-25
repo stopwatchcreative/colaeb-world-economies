@@ -1,0 +1,81 @@
+/* World Ranking of Economies: homepage look (Dec 25, 2026). Loaded after wer.min.css on /world-economies
+   and the country pages. Swaps the editorial serif/mono styling for the colaeb.com homepage system:
+   Sora headings, Source Sans body, navy ink, green actions, soft cards. Remove the <link> to restore. */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap");
+
+.wer-page{--wer-ink:#1F2A3C;--wer-slate:#3D4A5C;--wer-mute:#6B7686;--wer-line:#E3E6DF;--wer-paper:#FFFFFF;
+  --wer-serif:"Sora",system-ui,sans-serif;--wer-mono:"Sora",system-ui,sans-serif;--wer-g:#2ECC71;--wer-gd:#1B6E3F;
+  font-family:"Source Sans 3",system-ui,sans-serif;font-size:18px}
+
+/* headings */
+.wer-page h1,.wer-page h2,.wer-page h3,.wer-title,.wer-h2{font-family:"Sora",system-ui,sans-serif!important;font-weight:700!important;letter-spacing:-.03em!important;color:var(--wer-ink)}
+.wer-title{font-size:clamp(38px,5vw,64px)!important;line-height:1.04!important}
+.wer-h2{font-size:clamp(28px,3.4vw,42px)!important;line-height:1.08!important}
+.wer-page h3{letter-spacing:-.015em!important}
+
+/* eyebrow / kicker, like the homepage */
+.wer-kicker{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 "Sora",sans-serif!important;letter-spacing:.1em!important;color:var(--wer-gd)!important}
+.wer-kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--wer-g);box-shadow:0 0 0 4px rgba(46,204,113,.2);flex:none}
+
+/* body copy */
+.wer-lede{font-family:"Source Sans 3",sans-serif!important;font-size:20px!important;line-height:1.6!important;color:var(--wer-slate)}
+.wer-lede a{text-decoration-color:var(--wer-g)}
+.wer-page p,.wer-dek,.wer-meta,.wer-note{font-family:"Source Sans 3",sans-serif}
+.wer-meta{font-size:15px}
+
+/* masthead: mint glow instead of a ruled newspaper header */
+.wer-masthead{position:relative;overflow:hidden;border-bottom:0!important;padding:72px 0 56px!important;background:radial-gradient(circle at 10% 0%,#E6F6EA 0,rgba(255,255,255,0) 55%),#fff}
+.wer-masthead::after{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-200px;border-radius:50%;background:#FFE7D4;filter:blur(90px);opacity:.55;pointer-events:none}
+.wer-masthead .wer-wrap{position:relative;z-index:1}
+.wer-edition-mark{font-family:"Sora",sans-serif!important;font-weight:700!important;letter-spacing:-.05em!important;color:var(--wer-g)!important;opacity:.9}
+.wer-unranked{border-left-color:var(--wer-g)!important;background:#F6F7F4;border-radius:0 12px 12px 0;padding:10px 14px!important}
+
+/* sections alternate white / soft gray, no black rules */
+.wer-section{padding:88px 0!important}
+.wer-section:nth-of-type(even){background:#F6F7F4}
+.wer-hero{background:#F6F7F4;padding:56px 0 72px}
+.wer-section-head{border-top:0!important;padding-top:0!important;margin-bottom:32px!important;align-items:end}
+
+/* buttons */
+.wer-btn{border-radius:12px!important;border:1.5px solid #C9CFC4!important;font:700 15px/1 "Source Sans 3",sans-serif!important;padding:13px 18px!important;min-height:46px}
+.wer-btn:hover{background:#E9ECE6!important;color:var(--wer-ink)!important}
+.wer-btn-accent{background:var(--wer-g)!important;border-color:var(--wer-g)!important;color:#13241A!important;box-shadow:0 8px 22px rgba(46,204,113,.28)}
+.wer-btn-accent:hover{background:var(--wer-g)!important;filter:brightness(95%)}
+.wer-btn-sm{min-height:36px;padding:8px 12px!important;font-size:14px!important}
+.wer-select,.wer-input{border-radius:12px!important;border:1.5px solid #DDE2D9!important;padding:11px 14px!important;font-size:16px!important}
+.wer-select:focus,.wer-input:focus{border-color:var(--wer-g)!important;outline:none}
+
+/* metric tabs -> pills */
+.wer-metrics{gap:8px!important}
+.wer-metric{border-radius:999px!important;padding:9px 16px!important;font-size:14px!important;border:1px solid #E3E6DF!important}
+.wer-metric[aria-pressed=true]{background:var(--wer-ink)!important;color:#fff!important}
+
+/* cards */
+.wer-globe,.wer-map2d{border-radius:22px;overflow:hidden}
+.wer-stat-strip{border:0!important;gap:12px;background:transparent!important;margin-top:14px}
+.wer-stat{background:#fff;border:1px solid var(--wer-line)!important;border-radius:16px;padding:18px 20px!important}
+.wer-stat-label{font-family:"Sora",sans-serif;font-size:12px!important;letter-spacing:.1em!important;color:var(--wer-gd)!important}
+.wer-stat-value{font-family:"Sora",sans-serif!important;font-weight:700!important}
+.wer-findings{gap:16px!important;background:transparent!important;border:0!important}
+.wer-finding-card{border:1px solid var(--wer-line);border-radius:18px;box-shadow:0 10px 28px rgba(31,42,60,.06);transition:translate .2s,box-shadow .2s}
+.wer-finding-card:hover{background:#fff!important;translate:0 -3px;box-shadow:0 16px 36px rgba(31,42,60,.1)}
+.wer-finding-num,.wer-finding-n{font-family:"Sora",sans-serif!important;font-weight:700!important;color:var(--wer-gd)}
+.wer-compare-card,.wer-region,.wer-archive-item,.wer-profile{border-radius:18px!important;border:1px solid var(--wer-line)!important;background:#fff}
+.wer-mover{border-top-color:var(--wer-line)!important}
+.wer-mover-delta{font-family:"Sora",sans-serif!important;font-weight:700!important}
+.wer-chip{border-radius:999px!important;border-color:#C9CFC4!important}
+
+/* table */
+.wer-table-wrap{border-radius:18px!important;border:1px solid var(--wer-line)!important;box-shadow:0 10px 28px rgba(31,42,60,.06)}
+.wer-table th{background:var(--wer-ink)!important;font-family:"Sora",sans-serif;font-size:12px!important;letter-spacing:.04em}
+.wer-page td.wer-n,.wer-num{font-family:"Source Sans 3",sans-serif!important;font-weight:600;font-variant-numeric:tabular-nums}
+.wer-table tbody tr:hover,.wer-table tbody tr:focus{background:#EEF8F1!important}
+.wer-table tbody tr.is-hit{background:#D7F3E2!important}
+
+/* side panel + banner */
+.wer-panel{border-radius:22px 0 0 22px}
+.wer-panel-stats div b,.wer-panel-rank{font-family:"Sora",sans-serif!important}
+.wer-banner{background:var(--wer-ink)!important}
+.wer-banner a{color:#7BE3A6!important}
+
+@media (max-width:767px){.wer-masthead{padding:48px 0 40px!important}.wer-section{padding:64px 0!important}.wer-stat-strip{grid-template-columns:1fr 1fr!important}}
