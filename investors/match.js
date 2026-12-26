@@ -207,7 +207,7 @@
     hidden(form, "matches_html", "matches_html").value = "<ol>" + all.slice(0, EMAIL_TOP).map(function (m, i) {
       var esc = function (t) { return String(t || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
       return '<li><a href="' + esc(m.r.website) + '">' + esc(m.r.name) + "</a> &middot; " + esc([m.r.industry, m.r.place || m.r.country].filter(Boolean).join(", ")) + (i < 25 && m.why && m.why.length ? "<br><small>" + esc(m.why.join(" · ")) + "</small>" : "") + "</li>";
-    }).join("") + "</ol>" + JOIN_HTML;
+    }).join("") + "</ol>";
     return { q: q, all: all };
   }
 
