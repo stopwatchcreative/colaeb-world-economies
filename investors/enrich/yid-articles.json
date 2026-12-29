@@ -105,10 +105,27 @@
 "t": "Ando Raises $20M Seed for Team Chat Where AI Agents Are Coworkers",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/aniai-raises-15-million-series-a-cooking-robots-burger-chains": {
+"d": "2026-12-28",
+"m": {},
+"t": "Aniai Raises $15 Million Series A to Mass-Produce AI Cooking Robots for Burger Chains",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/antidote-health-raises-200m-series-b-1-2b-valuation-flint-capital": {
 "d": "2026-12-16",
 "m": {},
 "t": "Antidote Health Raises $200 Million Series B at $1.2 Billion Valuation to Expand AI-Native Health Insurance",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/apkudo-raises-105-million-device-passport-mufg-grotech": {
+"d": "2026-12-28",
+"m": {
+"h:grotech.com": "in",
+"h:harbert.net": "in",
+"h:lavrockvc.com": "in",
+"h:missionog.com": "in"
+},
+"t": "Apkudo Raises $105 Million to Give Every Used Phone a Digital Passport",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/arena-raises-200m-series-b-at-31b-valuation-to-rank-ai-models-and-agents": {
@@ -310,6 +327,14 @@
 "t": "Biotia Raises $9M to Scale UTI and Infectious Disease Diagnostics",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/biowings-therapeutics-raises-15-million-seed-ai-protein-drugs": {
+"d": "2026-12-29",
+"m": {
+"h:qimingvc.com": "led"
+},
+"t": "Biowings Therapeutics Raises About $15 Million to Design Protein Drugs With AI",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/bites-raises-40m-series-a-led-by-peakspan-for-ai-frontline-training": {
 "d": "2026-10-31",
 "m": {
@@ -440,6 +465,12 @@
 "d": "2026-10-16",
 "m": {},
 "t": "Caregiver Burnout Is Real. Respite Care Gives Richmond Families a Break",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/catharos-raises-68-million-steve-chu-carbon-capture-flux-xii": {
+"d": "2026-12-28",
+"m": {},
+"t": "Steve Chu's Catharos Raises $68 Million to Pull Carbon From the Air Without Subsidies",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/cathvision-raises-16m-healthcap-segulah-ecgenius-electrophysiology": {
@@ -727,6 +758,12 @@
 "h:radical.vc": "in"
 },
 "t": "San Francisco's Delphina Raises $7.5M From Radical Ventures and Costanoa to Take AI Analytics to the CEO's Office",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/desert-ant-labs-raises-23-million-seed-on-device-ai": {
+"d": "2026-12-28",
+"m": {},
+"t": "Desert Ant Labs Raises $23 Million Seed for AI That Runs on Phones and Laptops",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/desible-ai-raises-3-3m-to-build-ai-agents-for-banks-and-insurers-in-india": {
@@ -1062,6 +1099,14 @@
 "h:inovia.vc": "in"
 },
 "t": "gaiia Adds $22.5 Million to Series B to Modernize Telecom Operations",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/galaxies-raises-4-million-google-ai-futures-fund-brazil-marketing": {
+"d": "2026-12-28",
+"m": {
+"h:canastra.ventures": "in"
+},
+"t": "Brazil's Galaxies Raises $4 Million With Google AI Futures Fund to Test Ads on AI Personas",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/gama-17m-seed-satellite-solar-arrays": {
@@ -1446,6 +1491,22 @@
 "t": "Larridin Raises $30M Series A Led by Pelion to Measure AI Spend ROI",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/legitfit-raises-2-8-million-gym-software-ireland-us-expansion": {
+"d": "2026-12-28",
+"m": {
+"h:bvp.ie": "in",
+"h:deltapartners.com": "in",
+"h:enterprise-ireland.com": "in"
+},
+"t": "LegitFit Raises About $2.8 Million to Take Its Gym Software From Ireland to the US",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/lionsbot-raises-84-4-million-series-b2-freudenberg-cleaning-robots": {
+"d": "2026-12-28",
+"m": {},
+"t": "LionsBot Raises $84.4 Million to Move Its Robots Beyond Floor Cleaning",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/litellm-raises-24-7m-kleiner-perkins-enterprise-ai-gateway": {
 "d": "2026-12-14",
 "m": {
@@ -1579,6 +1640,15 @@
 "t": "Method Security Raises $140 Million Series B at $1.4 Billion Valuation for AI Cyber Defense",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/micropure-genomics-raises-1-million-san-diego-sample-preparation": {
+"d": "2026-12-28",
+"m": {
+"h:nih.gov": "in",
+"h:nsf.gov": "in"
+},
+"t": "MicroPure Genomics Raises $1 Million to Fix a Bottleneck in Genetic Testing",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/midstream-health-raises-20m-series-a-for-ai-hospital-finance-platform": {
 "d": "2026-11-02",
 "m": {
@@ -1692,6 +1762,14 @@
 "t": "San Francisco and Amsterdam-Based Mondrio Raises $3.75M Seed Led by Heartcore Capital for AI Pricing Agents",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/moneymoon-raises-6-million-series-a-p2p-lending-saudi-arabia": {
+"d": "2026-12-28",
+"m": {
+"h:aljaziracapital.com.sa": "in"
+},
+"t": "Moneymoon Raises $6 Million Series A to Expand Peer-to-Peer Lending in Saudi Arabia",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/monopulse-raises-23m-for-jamming-resistant-drones-is-europes-defense-tech-moment-here": {
 "d": "2026-10-12",
 "m": {
@@ -1725,6 +1803,12 @@
 "h:unitedventures.com": "led"
 },
 "t": "Italy's Mosaico Raises $8.3M Seed Led by United Ventures for Open-Source Robotics Data Infrastructure",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/motai-raises-110-million-seed-equity-debt-motorcycles-colombia": {
+"d": "2026-12-28",
+"m": {},
+"t": "Motai Raises $110 Million to Finance Motorcycles for Gig Workers in Colombia",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/munichs-playbook-raises-9m-eur8m-led-by-heal-capital-to-keep-pharmas-ai-agents-compliant": {
@@ -1804,6 +1888,12 @@
 "h:liquid2.vc": "in"
 },
 "t": "Nodal Networks Raises $11.3M Seed Led by Eniac Ventures for AI That Unclogs Shipping Ports",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/nootie-raises-1-2-million-kairon-capital-pet-care-india": {
+"d": "2026-12-28",
+"m": {},
+"t": "Nootie Raises $1.2 Million to Grow Its Profitable Pet Care Brand in India",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/northwood-space-raises-375m-series-c-led-by-a16z-dfj-growth": {
@@ -2135,6 +2225,14 @@
 "t": "Sharrp Ventures Just Bet $1M That Protein Pantry Can Change What’s in Your Pantry",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/prozo-raises-36-million-series-c-l-catterton-logistics-india": {
+"d": "2026-12-28",
+"m": {
+"h:lcatterton.com": "led"
+},
+"t": "Prozo Lands $36 Million Series C Led by L Catterton for India's Delivery Boom",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/pudu-robotics-90-6-million-series-e-extension-1-9-billion-valuation": {
 "d": "2026-12-25",
 "m": {
@@ -2276,6 +2374,15 @@
 "h:legendcapital.com.cn": "in"
 },
 "t": "RunYoung Tech Raises About $45 Million Led by Ant Group for Brain-Computer Interfaces",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/sablefell-raises-7-million-pre-seed-ai-cyber-defense-balderton": {
+"d": "2026-12-28",
+"m": {
+"h:balderton.com": "led",
+"h:seedcamp.com": "in"
+},
+"t": "Sablefell Raises $7 Million Pre-Seed to Build AI Cyber Defenses in Europe",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/sagittarius-logistics-1-2m-pre-seed-reusable-rockets": {
@@ -2585,6 +2692,15 @@
 "t": "StepSecurity Raises $20M Series A Led by Elephant to Stop Software Supply Chain Attacks",
 "v": 6
 },
+"https://www.yourinfodaily.com/p/sterling-raises-30-million-ai-investing-platform-lightspeed-ribbit": {
+"d": "2026-12-28",
+"m": {
+"h:motivepartners.com": "in",
+"h:ribbitcap.com": "led"
+},
+"t": "Sterling Raises $30 Million to Let AI Agents Run Personal Stock Portfolios",
+"v": 6
+},
 "https://www.yourinfodaily.com/p/stimcardio-raises-30m-series-a-for-wearable-afib-therapy-rhyvive": {
 "d": "2026-11-02",
 "m": {},
@@ -2615,6 +2731,15 @@
 "h:cyclecapital.com": "in"
 },
 "t": "Subeca Raises $3M: Can Amazon Sidewalk Modernize America's Water Meters?",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/sugar-fit-raises-17-million-series-b-diabetes-care-india": {
+"d": "2026-12-28",
+"m": {
+"h:biifund.com": "led",
+"h:tanglinvp.com": "in"
+},
+"t": "Sugar.fit Raises $17 Million Series B to Expand Diabetes Care Across India",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/sunfox-technologies-raises-7m-series-a-to-scale-spandan-portable-ecg": {
@@ -2653,6 +2778,14 @@
 "d": "2026-11-06",
 "m": {},
 "t": "TASE Global Raises $32 Million From ValueQuest's Tristar Fund to Scale Precision Manufacturing",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/teksic-raises-1-million-silicon-carbide-wafers-sweden": {
+"d": "2026-12-28",
+"m": {
+"h:turbinecapital.vc": "led"
+},
+"t": "TekSiC Raises About $1 Million to Build a European Supply of Chip Wafers",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/tendrils-compute-raises-30m-led-by-benchmark-to-rebuild-the-cpu": {
@@ -2999,6 +3132,34 @@
 "d": "2026-12-23",
 "m": {},
 "t": "XIOS/3 Discloses $12.8 Million in Backing for a New Way for AI to Write Software",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/yizhi-technology-raises-14-9-million-series-b-metal-3d-printing": {
+"d": "2026-12-28",
+"m": {},
+"t": "Yizhi Technology Raises $14.9 Million to Scale Up Metal 3D Printing",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/yoyogi-animation-group-raises-78-5-million-series-c-anime": {
+"d": "2026-12-27",
+"m": {
+"h:antinnovations.jp": "in",
+"h:smbcnikko.co.jp": "in",
+"h:tokyocentury.co.jp": "in"
+},
+"t": "Yoyogi Animation Group Raises $78.5 Million Series C to Grow Its Anime Talent Business",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/yu-foods-raises-7-million-capitar-ventures-instant-meals-india": {
+"d": "2026-12-28",
+"m": {},
+"t": "Yu Foods Raises Nearly $7 Million as Its Instant Meal Sales Double",
+"v": 6
+},
+"https://www.yourinfodaily.com/p/yuyu-pharma-invests-116000-buddy-bites-pet-food-series-a": {
+"d": "2026-12-28",
+"m": {},
+"t": "Yuyu Pharma Invests About $116,000 in Pet Food Startup Buddy Bites",
 "v": 6
 },
 "https://www.yourinfodaily.com/p/zipher-raises-53m-across-seed-and-series-a-to-build-an-autonomous-data-platform-for-ai-agents": {
