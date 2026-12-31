@@ -35,4 +35,13 @@ jobs:
           for f in investors/loader.min.js investors/investors-feed-enriched.json; do
             curl -s "https://purge.jsdelivr.net/gh/stopwatchcreative/colaeb-world-economies@main/$f" > /dev/null || true
           done
-          curl -s "https://cdn.jsdelivr.net/gh/stopwatchcreative/colaeb-world-economies@$SHA/investors/investors-feed-enriched.json" | python3 -c "import json,sys;print('LIVE',len(json.load(sys.stdin)))"
+          # jsDelivr sometimes refuses a brand-new commit for a moment (403), so retry for about 3 minutes before failing.
+          URL="https://cdn.jsdelivr.net/gh/stopwatchcreative/colaeb-world-economies@$SHA/investors/investors-feed-enriched.json"
+          for wait in 10 20 30 45 60 0; do
+            CODE=$(curl -s -m 60 -o /tmp/feed.json -w '%{http_code}' "$URL") || true
+            if [ "$CODE" = 200 ] && python3 -c "import json;print('LIVE',len(json.load(open('/tmp/feed.json'))))"; then exit 0; fi
+            echo "CDN not ready (HTTP $CODE): $(head -c 200 /tmp/feed.json 2>/dev/null || true)"
+            sleep "$wait"
+          done
+          echo "::error::jsDelivr did not serve the investor feed for $SHA after 6 tries (last HTTP $CODE)"
+          exit 1
